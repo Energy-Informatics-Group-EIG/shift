@@ -13,6 +13,7 @@ web/includes/config.local.php
 deploy.credentials
 deploy.credentials.*
 scripts/deploy-ftp.sh
+blacknight-support-request.md
 
 # Server-only setup utilities (keep copies locally if needed)
 web/install.php
