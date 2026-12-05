@@ -1,0 +1,2034 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#incentiveRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isPeerTradeEnabled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isAutomated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#assignedToWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInFlexService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#receivesDataFromMeter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#relatedSchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#relatedContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#optInWindow_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#customerOptOutAvailable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#reserveType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#forecastDataHash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#drType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInFlexibilityService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractEndTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#maximumCurtailment_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#frequencyResponseType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tariffType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#congestionRiskScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeSeller">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#PeerFlexClearingMechanism">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isExecutedOffMarket">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Prosumer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isActive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearingType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FlexibilityService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isUserSelectable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#operatesOnNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInSchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isTransparentLogic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#linkedToFlexService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#incentiveBonus_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FlexibilityServiceProvider">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeStartTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isInterruptible">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isRegulatorApproved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Aggregator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#accuracyClass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isEdgeDeployed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeTimestamp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#operatingStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#timeGranularity_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#BehindTheMeterFlexService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#createdByAutomation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#windowType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#validatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#hostsTariffPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dispatchPriorityLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#availablePower_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastDataCaptureTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isStrategicReserve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#definedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#includesClearingMechanism">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#belongsToActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBidirectionalReactiveSupport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#chargedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#StorageAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#GenerationAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#marketType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isMarketClearingWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastActivatedTimestamp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isCommunityModerated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Retailer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#DemandResponseService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#frequencyDeviationThreshold_Hz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isFaultDetected">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FrequencyRegulationService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#powerRating_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#StorageAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#allowsManualOverride">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#definedInContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#informedByForecast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeBuyer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastCalibrationDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#influencesTariffPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dispatchedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#operatedByActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#startTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#linkedToAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#measuredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isUsedForValidation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dataFrequency_sec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#verificationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#installedCapacity_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#GenerationAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#connectedToControl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#linkedToForecast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#monitorsActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#createdBySystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isSmartContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isDispatchable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#GenerationAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlsViaAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#scheduledActivation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isUsedForSettlement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#participatesInFlexibility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#failureReason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#definedInLocalPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tariffThreshold_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#penaltyRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#hasActivationPenalty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#targetedAtZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#energySaved_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedForGridStabilization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#GridService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#registrationNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isAutoRenewable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#supportsRealTimePricing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#standbyPower_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#applicableToUserType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#baselineMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#responseTime_sec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#LoadAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#comfortBand_Celsius">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#participatesIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#floorArea_m2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BuildingAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isValid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#minimumDeliveryVolume_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isContinuousResponse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#regulationAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#billingFrequency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#thermalStorageDuration_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#verifiedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBidirectional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#EVAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#scheduledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#reportsToPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#drivesBTMFlexService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastUpdatedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#latitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#executedThroughPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#voltageThresholdRange_V">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedForValidation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#targetedLocation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#offeredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#includedInTradeWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Producer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#pricePerUnit_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#activationSignalType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isValidationRequired">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#coefficientOfPerformance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Asset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradedAs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Actor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInForecast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ownedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#baselineEnergyUse_kWhYr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BuildingAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#scheduleType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#participationStartDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#minimumAvailabilityWindow_hr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#assetID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#installationDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#confidenceInterval_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#voltageLevel_kV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isFullyLocal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#VoltageSupportService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#enforcedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearingMechanismID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#aggregates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Aggregator"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#platformID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#scheduleID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#deliveredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ThermalAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#serviceID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#priorityScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#governsService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastUpdateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#sensorID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#energyCommitted_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastCongestionEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#nodeType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#validFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#feedsIntoPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ThermalInertiaService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FlexibilityContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlsAssetOperation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#attachedToNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#MarketFlexibilityService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#linkedToSchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#responseTime_ms">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#smartMeterID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBatteryPowered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#updatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#firmwareVersion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#generatedBySystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#agreedFlexVolume_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#settledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#buildingType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BuildingAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#reservePowerAvailable_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#comfortImpactScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dataFileURL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#nodeID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#hasSmartMeter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#activationNoticePeriod_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractStartTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#integratesActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#actorID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#initiatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#longitude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlAlgorithmType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastAuditDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#connectedToBuilding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#BuildingAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#algorithmVersion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#governedByDSO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#minimumCurtailment_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#LoadAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dispatchAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#updatesSchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#voltageSupportType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isWireless">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearingFrequency_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#complianceStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ControlAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#influencesComfortSystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ThermalAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#updatedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#designedByActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#reactivePowerCapacity_kVAR">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#PeerToPeerFlexibilityService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#validUntil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#marketFlexType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#participationEndDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#energyVolume_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#carbonReduction_kgCO2eq">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#connectedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#consentStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#region">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#relatedToAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isInteroperable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractedDuration_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#peakRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#monitorsAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isRevenueGrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#governanceModel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isTamperDetected">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isRemoteReadable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isValidated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#priorityLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isCongestionPoint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#powerFactorRange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dischargesTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#StorageAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#LoadAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearedInMarket">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#settlementInterval_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#temperatureDriftRate_Cpmin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#certificationLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#assignedToVPPO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#VirtualPowerPlantOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#offeredVolume_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#includesEquityWeighting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#maxThermalShift_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isDynamic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usesTariffSignal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBiDirectional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isRollingWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlledBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ThermalAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#GenerationAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlStrategy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#optOutWindow_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearsTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#actorType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#offPeakRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#granularity_sec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastReadTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#peerFlexType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isClearingEngineDistributed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#managedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityServiceProvider"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#monitoredBySensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#activationTime_sec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#confidenceScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Flexumer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isPrequalified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#eventNotificationTime_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#totalDERCapacity_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isCoOptimizedWithElectricLoad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlsAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#marketRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isIslandable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isAutonomous">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#accuracyRating_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#peerMatchingAlgorithm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#criticalPeakRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#connectedToSensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#TransactivePlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearedVolume_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#operatesMarket">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#EnergyCommunity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#transactionHash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#interoperabilityLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#responseAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#codeURL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlAssetType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#validatedAgainstData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastLocalAdjustmentTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#executedByUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tradeEndTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isManualOverrideAllowed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBatteryOptimized">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#participatesInMarket">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controlAssetID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isUserConfigurable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#meterType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#activationResponseTime_ms">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#endTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isLocationConstrained">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#referencedInForecast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#triggeredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#DemandResponseService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#MarketOperator"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TSO"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#DSO"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#paymentModel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ReserveCapacityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#thermalStorageCapacity_kWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Consumer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#thermalResponseAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#EVAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isDecentralizedExecution">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#reliabilityScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isBilateralContractAllowed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isCyberSecure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#forecastAccuracy_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInTradeWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#StorageAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#sensorType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#confirmsTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#stateOfCharge_percent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#StorageAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#associatedWithService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#committedPower_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FlexibilityTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isSmartContractBased">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SmartMeterAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isUsedInDecisionMaking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#minimumDuration_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#windowID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#MarketOperator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#VirtualAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#activatesService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#baseRate_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedByFlexTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInContract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#forecastType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#supportsAutomatedMatching">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#clearingPrice_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#settlementStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usesTariffPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#platformRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isPayAsBid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastResponseTimestamp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FrequencyRegulationService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usesSmartContracts">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#linkedToNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#connectedToNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#validatedByRegulator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#monitoredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#units">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#definesSchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#managedByActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#controls">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VirtualPowerPlantOperator"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#maximumDuration_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#locatedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#price_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#forecastID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#deployedOnPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#totalConnectedLoad_kW">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#hasMember">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#EnergyCommunity"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#equipmentType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#VoltageSupportService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#supportsSmartContracts">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#interactsWithNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Node"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#licensesActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#RegulatoryAuthority"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ForecastData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#tariffID">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#duration_min">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#includesTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#dataExportFormat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#governsTrade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerFlexClearingMechanism"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#thermalInertiaType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastMarketParticipationTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#MarketFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#applicableVoltageLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#contractBetween">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#hostsAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#Node"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedInService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#RegulatoryAuthority">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#usedByService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TradeWindow"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SensorAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isPermissioned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#platformName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#TransactivePlatform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#associatedWithAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#FlexibilitySchedule"/>
+    <rdfs:range rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isProbabilistic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#agreedPrice_EURperkWh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#PeerToPeerFlexibilityService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isIndoorSensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#TSO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#btmFlexType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#comfortImpactAcknowledged">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#BehindTheMeterFlexService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#TradeWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#isOccupancyAware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#ThermalInertiaService"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#ReserveCapacityService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#BuildingAsset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Asset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#unitOfMeasurement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SensorAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#DSO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#lastMaintenanceDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://shift-ontology.org/core#SmartMeterAsset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#TariffPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#VirtualPowerPlantOperator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://shift-ontology.org/core#Actor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#FlexibilitySchedule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#Node">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,4579 @@
+{
+    "version": "0.1.1",
+    "iriBase": "http://shift-ontology.org/core#",
+    "generated": "2026-07-15T10:30:18+00:00",
+    "stats": {
+        "classes": 44,
+        "objectProperties": 109,
+        "datatypeProperties": 245,
+        "rules": 35
+    },
+    "classes": {
+        "Actor": {
+            "iri": "http://shift-ontology.org/core#Actor",
+            "name": "Actor",
+            "label": "Actor",
+            "comment": "",
+            "subClassOf": [
+                "Thing"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "Aggregator": {
+            "iri": "http://shift-ontology.org/core#Aggregator",
+            "name": "Aggregator",
+            "label": "Aggregator",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "Asset": {
+            "iri": "http://shift-ontology.org/core#Asset",
+            "name": "Asset",
+            "label": "Asset",
+            "comment": "",
+            "subClassOf": [
+                "Thing"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "BehindTheMeterFlexService": {
+            "iri": "http://shift-ontology.org/core#BehindTheMeterFlexService",
+            "name": "BehindTheMeterFlexService",
+            "label": "BehindTheMeterFlexService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_flexibility_service.owl"
+        },
+        "BuildingAsset": {
+            "iri": "http://shift-ontology.org/core#BuildingAsset",
+            "name": "BuildingAsset",
+            "label": "BuildingAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "Consumer": {
+            "iri": "http://shift-ontology.org/core#Consumer",
+            "name": "Consumer",
+            "label": "Consumer",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "ControlAsset": {
+            "iri": "http://shift-ontology.org/core#ControlAsset",
+            "name": "ControlAsset",
+            "label": "ControlAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "DSO": {
+            "iri": "http://shift-ontology.org/core#DSO",
+            "name": "DSO",
+            "label": "DSO",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_dso.owl"
+        },
+        "DemandResponseService": {
+            "iri": "http://shift-ontology.org/core#DemandResponseService",
+            "name": "DemandResponseService",
+            "label": "DemandResponseService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_flexibility_service.owl"
+        },
+        "EVAsset": {
+            "iri": "http://shift-ontology.org/core#EVAsset",
+            "name": "EVAsset",
+            "label": "EVAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "EnergyCommunity": {
+            "iri": "http://shift-ontology.org/core#EnergyCommunity",
+            "name": "EnergyCommunity",
+            "label": "EnergyCommunity",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "FlexibilityContract": {
+            "iri": "http://shift-ontology.org/core#FlexibilityContract",
+            "name": "FlexibilityContract",
+            "label": "FlexibilityContract",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_flexibility_contract.owl"
+        },
+        "FlexibilitySchedule": {
+            "iri": "http://shift-ontology.org/core#FlexibilitySchedule",
+            "name": "FlexibilitySchedule",
+            "label": "FlexibilitySchedule",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "FlexibilityService": {
+            "iri": "http://shift-ontology.org/core#FlexibilityService",
+            "name": "FlexibilityService",
+            "label": "FlexibilityService",
+            "comment": "",
+            "subClassOf": [
+                "Thing"
+            ],
+            "source": "shift_flexibility_service.owl"
+        },
+        "FlexibilityServiceProvider": {
+            "iri": "http://shift-ontology.org/core#FlexibilityServiceProvider",
+            "name": "FlexibilityServiceProvider",
+            "label": "FlexibilityServiceProvider",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "FlexibilityTrade": {
+            "iri": "http://shift-ontology.org/core#FlexibilityTrade",
+            "name": "FlexibilityTrade",
+            "label": "FlexibilityTrade",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_flexibility_trade.owl"
+        },
+        "Flexumer": {
+            "iri": "http://shift-ontology.org/core#Flexumer",
+            "name": "Flexumer",
+            "label": "Flexumer",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "ForecastData": {
+            "iri": "http://shift-ontology.org/core#ForecastData",
+            "name": "ForecastData",
+            "label": "ForecastData",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_forecast_data.owl"
+        },
+        "FrequencyRegulationService": {
+            "iri": "http://shift-ontology.org/core#FrequencyRegulationService",
+            "name": "FrequencyRegulationService",
+            "label": "FrequencyRegulationService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "GenerationAsset": {
+            "iri": "http://shift-ontology.org/core#GenerationAsset",
+            "name": "GenerationAsset",
+            "label": "GenerationAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "LoadAsset": {
+            "iri": "http://shift-ontology.org/core#LoadAsset",
+            "name": "LoadAsset",
+            "label": "LoadAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "MarketFlexibilityService": {
+            "iri": "http://shift-ontology.org/core#MarketFlexibilityService",
+            "name": "MarketFlexibilityService",
+            "label": "MarketFlexibilityService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "MarketOperator": {
+            "iri": "http://shift-ontology.org/core#MarketOperator",
+            "name": "MarketOperator",
+            "label": "MarketOperator",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_market_operator.owl"
+        },
+        "Node": {
+            "iri": "http://shift-ontology.org/core#Node",
+            "name": "Node",
+            "label": "Node",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_node.owl"
+        },
+        "PeerFlexClearingMechanism": {
+            "iri": "http://shift-ontology.org/core#PeerFlexClearingMechanism",
+            "name": "PeerFlexClearingMechanism",
+            "label": "PeerFlexClearingMechanism",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "PeerToPeerFlexibilityService": {
+            "iri": "http://shift-ontology.org/core#PeerToPeerFlexibilityService",
+            "name": "PeerToPeerFlexibilityService",
+            "label": "PeerToPeerFlexibilityService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "Producer": {
+            "iri": "http://shift-ontology.org/core#Producer",
+            "name": "Producer",
+            "label": "Producer",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "Prosumer": {
+            "iri": "http://shift-ontology.org/core#Prosumer",
+            "name": "Prosumer",
+            "label": "Prosumer",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "RegulatoryAuthority": {
+            "iri": "http://shift-ontology.org/core#RegulatoryAuthority",
+            "name": "RegulatoryAuthority",
+            "label": "RegulatoryAuthority",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "ReserveCapacityService": {
+            "iri": "http://shift-ontology.org/core#ReserveCapacityService",
+            "name": "ReserveCapacityService",
+            "label": "ReserveCapacityService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "Retailer": {
+            "iri": "http://shift-ontology.org/core#Retailer",
+            "name": "Retailer",
+            "label": "Retailer",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "SensorAsset": {
+            "iri": "http://shift-ontology.org/core#SensorAsset",
+            "name": "SensorAsset",
+            "label": "SensorAsset",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_sensor_asset.owl"
+        },
+        "SmartMeterAsset": {
+            "iri": "http://shift-ontology.org/core#SmartMeterAsset",
+            "name": "SmartMeterAsset",
+            "label": "SmartMeterAsset",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "StorageAsset": {
+            "iri": "http://shift-ontology.org/core#StorageAsset",
+            "name": "StorageAsset",
+            "label": "StorageAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "TSO": {
+            "iri": "http://shift-ontology.org/core#TSO",
+            "name": "TSO",
+            "label": "TSO",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_tso.owl"
+        },
+        "TariffPlan": {
+            "iri": "http://shift-ontology.org/core#TariffPlan",
+            "name": "TariffPlan",
+            "label": "TariffPlan",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_tariff_plan.owl"
+        },
+        "ThermalAsset": {
+            "iri": "http://shift-ontology.org/core#ThermalAsset",
+            "name": "ThermalAsset",
+            "label": "ThermalAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "ThermalInertiaService": {
+            "iri": "http://shift-ontology.org/core#ThermalInertiaService",
+            "name": "ThermalInertiaService",
+            "label": "ThermalInertiaService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "Thing": {
+            "iri": "http://example.org/shift#Thing",
+            "name": "Thing",
+            "label": "Thing",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "TradeWindow": {
+            "iri": "http://shift-ontology.org/core#TradeWindow",
+            "name": "TradeWindow",
+            "label": "TradeWindow",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_trade_window.owl"
+        },
+        "TransactivePlatform": {
+            "iri": "http://shift-ontology.org/core#TransactivePlatform",
+            "name": "TransactivePlatform",
+            "label": "TransactivePlatform",
+            "comment": "",
+            "subClassOf": [],
+            "source": "shift_transactive_platform.owl"
+        },
+        "VirtualAsset": {
+            "iri": "http://shift-ontology.org/core#VirtualAsset",
+            "name": "VirtualAsset",
+            "label": "VirtualAsset",
+            "comment": "",
+            "subClassOf": [
+                "Asset"
+            ],
+            "source": "shift_detailed_asset.owl"
+        },
+        "VirtualPowerPlantOperator": {
+            "iri": "http://shift-ontology.org/core#VirtualPowerPlantOperator",
+            "name": "VirtualPowerPlantOperator",
+            "label": "VirtualPowerPlantOperator",
+            "comment": "",
+            "subClassOf": [
+                "Actor"
+            ],
+            "source": "shift_detailed_actor.owl"
+        },
+        "VoltageSupportService": {
+            "iri": "http://shift-ontology.org/core#VoltageSupportService",
+            "name": "VoltageSupportService",
+            "label": "VoltageSupportService",
+            "comment": "",
+            "subClassOf": [
+                "FlexibilityService"
+            ],
+            "source": "shift_voltage_support_service.owl"
+        }
+    },
+    "objectProperties": {
+        "activatesService": {
+            "iri": "http://shift-ontology.org/core#activatesService",
+            "name": "activatesService",
+            "label": "activatesService",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "FlexibilityService",
+            "source": "shift_control_asset.owl"
+        },
+        "aggregates": {
+            "iri": "http://shift-ontology.org/core#aggregates",
+            "name": "aggregates",
+            "label": "aggregates",
+            "comment": "",
+            "domain": "Aggregator",
+            "range": "FlexibilityServiceProvider",
+            "source": "shift_detailed_actor.owl"
+        },
+        "assignedToVPPO": {
+            "iri": "http://shift-ontology.org/core#assignedToVPPO",
+            "name": "assignedToVPPO",
+            "label": "assignedToVPPO",
+            "comment": "",
+            "domain": "Asset",
+            "range": "VirtualPowerPlantOperator",
+            "source": "shift_detailed_asset.owl"
+        },
+        "assignedToWindow": {
+            "iri": "http://shift-ontology.org/core#assignedToWindow",
+            "name": "assignedToWindow",
+            "label": "assignedToWindow",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "TradeWindow",
+            "source": "shift_control_asset.owl"
+        },
+        "associatedWithAsset": {
+            "iri": "http://shift-ontology.org/core#associatedWithAsset",
+            "name": "associatedWithAsset",
+            "label": "associatedWithAsset",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "Asset",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "associatedWithService": {
+            "iri": "http://shift-ontology.org/core#associatedWithService",
+            "name": "associatedWithService",
+            "label": "associatedWithService",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "FlexibilityService",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "attachedToNode": {
+            "iri": "http://shift-ontology.org/core#attachedToNode",
+            "name": "attachedToNode",
+            "label": "attachedToNode",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "Node",
+            "source": "shift_sensor_asset.owl"
+        },
+        "belongsToActor": {
+            "iri": "http://shift-ontology.org/core#belongsToActor",
+            "name": "belongsToActor",
+            "label": "belongsToActor",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "Actor",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "chargedFrom": {
+            "iri": "http://shift-ontology.org/core#chargedFrom",
+            "name": "chargedFrom",
+            "label": "chargedFrom",
+            "comment": "",
+            "domain": "StorageAsset",
+            "range": "GenerationAsset",
+            "source": "shift_detailed_asset.owl"
+        },
+        "clearedBy": {
+            "iri": "http://shift-ontology.org/core#clearedBy",
+            "name": "clearedBy",
+            "label": "clearedBy",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "PeerFlexClearingMechanism",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "clearedInMarket": {
+            "iri": "http://shift-ontology.org/core#clearedInMarket",
+            "name": "clearedInMarket",
+            "label": "clearedInMarket",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "MarketOperator",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "clearsTrade": {
+            "iri": "http://shift-ontology.org/core#clearsTrade",
+            "name": "clearsTrade",
+            "label": "clearsTrade",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "FlexibilityTrade",
+            "source": "shift_transactive_platform.owl"
+        },
+        "confirmsTrade": {
+            "iri": "http://shift-ontology.org/core#confirmsTrade",
+            "name": "confirmsTrade",
+            "label": "confirmsTrade",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "FlexibilityTrade",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "connectedTo": {
+            "iri": "http://shift-ontology.org/core#connectedTo",
+            "name": "connectedTo",
+            "label": "connectedTo",
+            "comment": "",
+            "domain": "Asset",
+            "range": "Asset",
+            "source": "shift_detailed_asset.owl"
+        },
+        "connectedToBuilding": {
+            "iri": "http://shift-ontology.org/core#connectedToBuilding",
+            "name": "connectedToBuilding",
+            "label": "connectedToBuilding",
+            "comment": "",
+            "domain": "Asset",
+            "range": "BuildingAsset",
+            "source": "shift_detailed_asset.owl"
+        },
+        "connectedToControl": {
+            "iri": "http://shift-ontology.org/core#connectedToControl",
+            "name": "connectedToControl",
+            "label": "connectedToControl",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "ControlAsset",
+            "source": "shift_sensor_asset.owl"
+        },
+        "connectedToNode": {
+            "iri": "http://shift-ontology.org/core#connectedToNode",
+            "name": "connectedToNode",
+            "label": "connectedToNode",
+            "comment": "",
+            "domain": "Node",
+            "range": "Node",
+            "source": "shift_node.owl"
+        },
+        "connectedToSensor": {
+            "iri": "http://shift-ontology.org/core#connectedToSensor",
+            "name": "connectedToSensor",
+            "label": "connectedToSensor",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "SensorAsset",
+            "source": "shift_control_asset.owl"
+        },
+        "contractBetween": {
+            "iri": "http://shift-ontology.org/core#contractBetween",
+            "name": "contractBetween",
+            "label": "contractBetween",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "Actor",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "controlledBy": {
+            "iri": "http://shift-ontology.org/core#controlledBy",
+            "name": "controlledBy",
+            "label": "controlledBy",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "ControlAsset",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "controls": {
+            "iri": "http://shift-ontology.org/core#controls",
+            "name": "controls",
+            "label": "controls",
+            "comment": "",
+            "domain": "VirtualPowerPlantOperator",
+            "range": "Asset",
+            "source": "shift_detailed_actor.owl"
+        },
+        "controlsAsset": {
+            "iri": "http://shift-ontology.org/core#controlsAsset",
+            "name": "controlsAsset",
+            "label": "controlsAsset",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "Asset",
+            "source": "shift_control_asset.owl"
+        },
+        "controlsAssetOperation": {
+            "iri": "http://shift-ontology.org/core#controlsAssetOperation",
+            "name": "controlsAssetOperation",
+            "label": "controlsAssetOperation",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "ControlAsset",
+            "source": "shift_trade_window.owl"
+        },
+        "controlsViaAsset": {
+            "iri": "http://shift-ontology.org/core#controlsViaAsset",
+            "name": "controlsViaAsset",
+            "label": "controlsViaAsset",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "ControlAsset",
+            "source": "shift_transactive_platform.owl"
+        },
+        "definedBy": {
+            "iri": "http://shift-ontology.org/core#definedBy",
+            "name": "definedBy",
+            "label": "definedBy",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "Actor",
+            "source": "shift_tariff_plan.owl"
+        },
+        "definedInContract": {
+            "iri": "http://shift-ontology.org/core#definedInContract",
+            "name": "definedInContract",
+            "label": "definedInContract",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "FlexibilityContract",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "definedInLocalPolicy": {
+            "iri": "http://example.org/shift#definedInLocalPolicy",
+            "name": "definedInLocalPolicy",
+            "label": "definedInLocalPolicy",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "FlexibilityContract",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "definesSchedule": {
+            "iri": "http://shift-ontology.org/core#definesSchedule",
+            "name": "definesSchedule",
+            "label": "definesSchedule",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "FlexibilitySchedule",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "deliveredBy": {
+            "iri": "http://shift-ontology.org/core#deliveredBy",
+            "name": "deliveredBy",
+            "label": "deliveredBy",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "Asset",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "deployedOnPlatform": {
+            "iri": "http://shift-ontology.org/core#deployedOnPlatform",
+            "name": "deployedOnPlatform",
+            "label": "deployedOnPlatform",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "TransactivePlatform",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "designedByActor": {
+            "iri": "http://shift-ontology.org/core#designedByActor",
+            "name": "designedByActor",
+            "label": "designedByActor",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "Actor",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "dischargesTo": {
+            "iri": "http://shift-ontology.org/core#dischargesTo",
+            "name": "dischargesTo",
+            "label": "dischargesTo",
+            "comment": "",
+            "domain": "StorageAsset",
+            "range": "LoadAsset",
+            "source": "shift_detailed_asset.owl"
+        },
+        "dispatchedBy": {
+            "iri": "http://shift-ontology.org/core#dispatchedBy",
+            "name": "dispatchedBy",
+            "label": "dispatchedBy",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "FlexibilityServiceProvider",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "drivesBTMFlexService": {
+            "iri": "http://shift-ontology.org/core#drivesBTMFlexService",
+            "name": "drivesBTMFlexService",
+            "label": "drivesBTMFlexService",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "BehindTheMeterFlexService",
+            "source": "shift_tariff_plan.owl"
+        },
+        "enforcedBy": {
+            "iri": "http://shift-ontology.org/core#enforcedBy",
+            "name": "enforcedBy",
+            "label": "enforcedBy",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "MarketOperator",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "executedByUser": {
+            "iri": "http://example.org/shift#executedByUser",
+            "name": "executedByUser",
+            "label": "executedByUser",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "Actor",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "executedThroughPlatform": {
+            "iri": "http://shift-ontology.org/core#executedThroughPlatform",
+            "name": "executedThroughPlatform",
+            "label": "executedThroughPlatform",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "TransactivePlatform",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "feedsIntoPlatform": {
+            "iri": "http://shift-ontology.org/core#feedsIntoPlatform",
+            "name": "feedsIntoPlatform",
+            "label": "feedsIntoPlatform",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "TransactivePlatform",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "generatedBySystem": {
+            "iri": "http://shift-ontology.org/core#generatedBySystem",
+            "name": "generatedBySystem",
+            "label": "generatedBySystem",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "ControlAsset",
+            "source": "shift_forecast_data.owl"
+        },
+        "governedByDSO": {
+            "iri": "http://shift-ontology.org/core#governedByDSO",
+            "name": "governedByDSO",
+            "label": "governedByDSO",
+            "comment": "",
+            "domain": "Node",
+            "range": "Actor",
+            "source": "shift_node.owl"
+        },
+        "governsService": {
+            "iri": "http://shift-ontology.org/core#governsService",
+            "name": "governsService",
+            "label": "governsService",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "FlexibilityService",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "governsTrade": {
+            "iri": "http://shift-ontology.org/core#governsTrade",
+            "name": "governsTrade",
+            "label": "governsTrade",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "FlexibilityTrade",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "hasMember": {
+            "iri": "http://shift-ontology.org/core#hasMember",
+            "name": "hasMember",
+            "label": "hasMember",
+            "comment": "",
+            "domain": "EnergyCommunity",
+            "range": "Actor",
+            "source": "shift_detailed_actor.owl"
+        },
+        "hasSmartMeter": {
+            "iri": "http://shift-ontology.org/core#hasSmartMeter",
+            "name": "hasSmartMeter",
+            "label": "hasSmartMeter",
+            "comment": "",
+            "domain": "Node",
+            "range": "SmartMeterAsset",
+            "source": "shift_node.owl"
+        },
+        "hostsAsset": {
+            "iri": "http://shift-ontology.org/core#hostsAsset",
+            "name": "hostsAsset",
+            "label": "hostsAsset",
+            "comment": "",
+            "domain": "Node",
+            "range": "Asset",
+            "source": "shift_node.owl"
+        },
+        "hostsTariffPlan": {
+            "iri": "http://shift-ontology.org/core#hostsTariffPlan",
+            "name": "hostsTariffPlan",
+            "label": "hostsTariffPlan",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "TariffPlan",
+            "source": "shift_transactive_platform.owl"
+        },
+        "includedInTradeWindow": {
+            "iri": "http://shift-ontology.org/core#includedInTradeWindow",
+            "name": "includedInTradeWindow",
+            "label": "includedInTradeWindow",
+            "comment": "",
+            "domain": "Node",
+            "range": "TradeWindow",
+            "source": "shift_node.owl"
+        },
+        "includesClearingMechanism": {
+            "iri": "http://shift-ontology.org/core#includesClearingMechanism",
+            "name": "includesClearingMechanism",
+            "label": "includesClearingMechanism",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "PeerFlexClearingMechanism",
+            "source": "shift_transactive_platform.owl"
+        },
+        "includesTrade": {
+            "iri": "http://shift-ontology.org/core#includesTrade",
+            "name": "includesTrade",
+            "label": "includesTrade",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "FlexibilityTrade",
+            "source": "shift_trade_window.owl"
+        },
+        "influencesComfortSystem": {
+            "iri": "http://example.org/shift#influencesComfortSystem",
+            "name": "influencesComfortSystem",
+            "label": "influencesComfortSystem",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "ThermalAsset",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "influencesTariffPlan": {
+            "iri": "http://shift-ontology.org/core#influencesTariffPlan",
+            "name": "influencesTariffPlan",
+            "label": "influencesTariffPlan",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "TariffPlan",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "informedByForecast": {
+            "iri": "http://shift-ontology.org/core#informedByForecast",
+            "name": "informedByForecast",
+            "label": "informedByForecast",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "ForecastData",
+            "source": "shift_trade_window.owl"
+        },
+        "initiatedBy": {
+            "iri": "http://shift-ontology.org/core#initiatedBy",
+            "name": "initiatedBy",
+            "label": "initiatedBy",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "Actor",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "integratesActor": {
+            "iri": "http://shift-ontology.org/core#integratesActor",
+            "name": "integratesActor",
+            "label": "integratesActor",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "Actor",
+            "source": "shift_transactive_platform.owl"
+        },
+        "interactsWithNode": {
+            "iri": "http://shift-ontology.org/core#interactsWithNode",
+            "name": "interactsWithNode",
+            "label": "interactsWithNode",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "Node",
+            "source": "shift_transactive_platform.owl"
+        },
+        "licensesActor": {
+            "iri": "http://shift-ontology.org/core#licensesActor",
+            "name": "licensesActor",
+            "label": "licensesActor",
+            "comment": "",
+            "domain": "RegulatoryAuthority",
+            "range": "Actor",
+            "source": "shift_detailed_actor.owl"
+        },
+        "linkedToAsset": {
+            "iri": "http://example.org/shift#linkedToAsset",
+            "name": "linkedToAsset",
+            "label": "linkedToAsset",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "Asset",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "linkedToFlexService": {
+            "iri": "http://shift-ontology.org/core#linkedToFlexService",
+            "name": "linkedToFlexService",
+            "label": "linkedToFlexService",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "FlexibilityService",
+            "source": "shift_tariff_plan.owl"
+        },
+        "linkedToForecast": {
+            "iri": "http://shift-ontology.org/core#linkedToForecast",
+            "name": "linkedToForecast",
+            "label": "linkedToForecast",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "ForecastData",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "linkedToNode": {
+            "iri": "http://shift-ontology.org/core#linkedToNode",
+            "name": "linkedToNode",
+            "label": "linkedToNode",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "Node",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "linkedToSchedule": {
+            "iri": "http://shift-ontology.org/core#linkedToSchedule",
+            "name": "linkedToSchedule",
+            "label": "linkedToSchedule",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "FlexibilitySchedule",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "locatedAt": {
+            "iri": "http://shift-ontology.org/core#locatedAt",
+            "name": "locatedAt",
+            "label": "locatedAt",
+            "comment": "",
+            "domain": "Asset",
+            "range": "Node",
+            "source": "shift_detailed_asset.owl"
+        },
+        "managedBy": {
+            "iri": "http://shift-ontology.org/core#managedBy",
+            "name": "managedBy",
+            "label": "managedBy",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "FlexibilityServiceProvider",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "managedByActor": {
+            "iri": "http://shift-ontology.org/core#managedByActor",
+            "name": "managedByActor",
+            "label": "managedByActor",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "Actor",
+            "source": "shift_control_asset.owl"
+        },
+        "measuredBy": {
+            "iri": "http://shift-ontology.org/core#measuredBy",
+            "name": "measuredBy",
+            "label": "measuredBy",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "SmartMeterAsset",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "monitoredBy": {
+            "iri": "http://shift-ontology.org/core#monitoredBy",
+            "name": "monitoredBy",
+            "label": "monitoredBy",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "SmartMeterAsset",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "monitoredBySensor": {
+            "iri": "http://shift-ontology.org/core#monitoredBySensor",
+            "name": "monitoredBySensor",
+            "label": "monitoredBySensor",
+            "comment": "",
+            "domain": "Node",
+            "range": "SensorAsset",
+            "source": "shift_node.owl"
+        },
+        "monitorsActor": {
+            "iri": "http://shift-ontology.org/core#monitorsActor",
+            "name": "monitorsActor",
+            "label": "monitorsActor",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "Actor",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "monitorsAsset": {
+            "iri": "http://shift-ontology.org/core#monitorsAsset",
+            "name": "monitorsAsset",
+            "label": "monitorsAsset",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "Asset",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "offeredBy": {
+            "iri": "http://shift-ontology.org/core#offeredBy",
+            "name": "offeredBy",
+            "label": "offeredBy",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "Actor",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "operatedByActor": {
+            "iri": "http://shift-ontology.org/core#operatedByActor",
+            "name": "operatedByActor",
+            "label": "operatedByActor",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "Actor",
+            "source": "shift_transactive_platform.owl"
+        },
+        "operatesMarket": {
+            "iri": "http://shift-ontology.org/core#operatesMarket",
+            "name": "operatesMarket",
+            "label": "operatesMarket",
+            "comment": "",
+            "domain": "MarketOperator",
+            "range": "Actor",
+            "source": "shift_detailed_actor.owl"
+        },
+        "operatesOnNode": {
+            "iri": "http://shift-ontology.org/core#operatesOnNode",
+            "name": "operatesOnNode",
+            "label": "operatesOnNode",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "Node",
+            "source": "shift_trade_window.owl"
+        },
+        "ownedBy": {
+            "iri": "http://shift-ontology.org/core#ownedBy",
+            "name": "ownedBy",
+            "label": "ownedBy",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "Actor",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "participatesIn": {
+            "iri": "http://shift-ontology.org/core#participatesIn",
+            "name": "participatesIn",
+            "label": "participatesIn",
+            "comment": "",
+            "domain": "Actor",
+            "range": "MarketOperator",
+            "source": "shift_detailed_actor.owl"
+        },
+        "participatesInFlexibility": {
+            "iri": "http://shift-ontology.org/core#participatesInFlexibility",
+            "name": "participatesInFlexibility",
+            "label": "participatesInFlexibility",
+            "comment": "",
+            "domain": "Asset",
+            "range": "FlexibilityService",
+            "source": "shift_detailed_asset.owl"
+        },
+        "participatesInMarket": {
+            "iri": "http://shift-ontology.org/core#participatesInMarket",
+            "name": "participatesInMarket",
+            "label": "participatesInMarket",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "MarketOperator",
+            "source": "shift_flexibility_service.owl"
+        },
+        "receivesDataFromMeter": {
+            "iri": "http://shift-ontology.org/core#receivesDataFromMeter",
+            "name": "receivesDataFromMeter",
+            "label": "receivesDataFromMeter",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "SmartMeterAsset",
+            "source": "shift_transactive_platform.owl"
+        },
+        "referencedInForecast": {
+            "iri": "http://shift-ontology.org/core#referencedInForecast",
+            "name": "referencedInForecast",
+            "label": "referencedInForecast",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "ForecastData",
+            "source": "shift_tariff_plan.owl"
+        },
+        "relatedContract": {
+            "iri": "http://shift-ontology.org/core#relatedContract",
+            "name": "relatedContract",
+            "label": "relatedContract",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "FlexibilityContract",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "relatedSchedule": {
+            "iri": "http://shift-ontology.org/core#relatedSchedule",
+            "name": "relatedSchedule",
+            "label": "relatedSchedule",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "FlexibilitySchedule",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "relatedToAsset": {
+            "iri": "http://shift-ontology.org/core#relatedToAsset",
+            "name": "relatedToAsset",
+            "label": "relatedToAsset",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "Asset",
+            "source": "shift_forecast_data.owl"
+        },
+        "reportsToPlatform": {
+            "iri": "http://shift-ontology.org/core#reportsToPlatform",
+            "name": "reportsToPlatform",
+            "label": "reportsToPlatform",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "TransactivePlatform",
+            "source": "shift_control_asset.owl"
+        },
+        "scheduledBy": {
+            "iri": "http://shift-ontology.org/core#scheduledBy",
+            "name": "scheduledBy",
+            "label": "scheduledBy",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "FlexibilityServiceProvider",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "settledBy": {
+            "iri": "http://shift-ontology.org/core#settledBy",
+            "name": "settledBy",
+            "label": "settledBy",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "MarketOperator",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "targetedAtZone": {
+            "iri": "http://shift-ontology.org/core#targetedAtZone",
+            "name": "targetedAtZone",
+            "label": "targetedAtZone",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "Node",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "targetedLocation": {
+            "iri": "http://shift-ontology.org/core#targetedLocation",
+            "name": "targetedLocation",
+            "label": "targetedLocation",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "Node",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeBuyer": {
+            "iri": "http://shift-ontology.org/core#tradeBuyer",
+            "name": "tradeBuyer",
+            "label": "tradeBuyer",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "Actor",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeSeller": {
+            "iri": "http://shift-ontology.org/core#tradeSeller",
+            "name": "tradeSeller",
+            "label": "tradeSeller",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "Actor",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradedAs": {
+            "iri": "http://shift-ontology.org/core#tradedAs",
+            "name": "tradedAs",
+            "label": "tradedAs",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "FlexibilityProduct",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "triggeredBy": {
+            "iri": "http://shift-ontology.org/core#triggeredBy",
+            "name": "triggeredBy",
+            "label": "triggeredBy",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "DSO",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "updatedBy": {
+            "iri": "http://shift-ontology.org/core#updatedBy",
+            "name": "updatedBy",
+            "label": "updatedBy",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "ControlAsset",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "updatesSchedule": {
+            "iri": "http://shift-ontology.org/core#updatesSchedule",
+            "name": "updatesSchedule",
+            "label": "updatesSchedule",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "FlexibilitySchedule",
+            "source": "shift_control_asset.owl"
+        },
+        "usedByFlexTrade": {
+            "iri": "http://shift-ontology.org/core#usedByFlexTrade",
+            "name": "usedByFlexTrade",
+            "label": "usedByFlexTrade",
+            "comment": "",
+            "domain": "Node",
+            "range": "FlexibilityTrade",
+            "source": "shift_node.owl"
+        },
+        "usedByService": {
+            "iri": "http://shift-ontology.org/core#usedByService",
+            "name": "usedByService",
+            "label": "usedByService",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "FlexibilityService",
+            "source": "shift_trade_window.owl"
+        },
+        "usedForGridStabilization": {
+            "iri": "http://shift-ontology.org/core#usedForGridStabilization",
+            "name": "usedForGridStabilization",
+            "label": "usedForGridStabilization",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "GridService",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "usedForValidation": {
+            "iri": "http://shift-ontology.org/core#usedForValidation",
+            "name": "usedForValidation",
+            "label": "usedForValidation",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "FlexibilitySchedule",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "usedInContract": {
+            "iri": "http://shift-ontology.org/core#usedInContract",
+            "name": "usedInContract",
+            "label": "usedInContract",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "FlexibilityContract",
+            "source": "shift_tariff_plan.owl"
+        },
+        "usedInFlexService": {
+            "iri": "http://shift-ontology.org/core#usedInFlexService",
+            "name": "usedInFlexService",
+            "label": "usedInFlexService",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "FlexibilityService",
+            "source": "shift_sensor_asset.owl"
+        },
+        "usedInFlexibilityService": {
+            "iri": "http://shift-ontology.org/core#usedInFlexibilityService",
+            "name": "usedInFlexibilityService",
+            "label": "usedInFlexibilityService",
+            "comment": "",
+            "domain": "Asset",
+            "range": "FlexibilityService",
+            "source": "shift_detailed_asset.owl"
+        },
+        "usedInForecast": {
+            "iri": "http://shift-ontology.org/core#usedInForecast",
+            "name": "usedInForecast",
+            "label": "usedInForecast",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "ForecastData",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "usedInSchedule": {
+            "iri": "http://shift-ontology.org/core#usedInSchedule",
+            "name": "usedInSchedule",
+            "label": "usedInSchedule",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "FlexibilitySchedule",
+            "source": "shift_forecast_data.owl"
+        },
+        "usedInService": {
+            "iri": "http://shift-ontology.org/core#usedInService",
+            "name": "usedInService",
+            "label": "usedInService",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "FlexibilityService",
+            "source": "shift_forecast_data.owl"
+        },
+        "usedInTradeWindow": {
+            "iri": "http://shift-ontology.org/core#usedInTradeWindow",
+            "name": "usedInTradeWindow",
+            "label": "usedInTradeWindow",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "TradeWindow",
+            "source": "shift_forecast_data.owl"
+        },
+        "usesTariffPlan": {
+            "iri": "http://shift-ontology.org/core#usesTariffPlan",
+            "name": "usesTariffPlan",
+            "label": "usesTariffPlan",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "TariffPlan",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "usesTariffSignal": {
+            "iri": "http://example.org/shift#usesTariffSignal",
+            "name": "usesTariffSignal",
+            "label": "usesTariffSignal",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "TariffPlan",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "validatedAgainstData": {
+            "iri": "http://shift-ontology.org/core#validatedAgainstData",
+            "name": "validatedAgainstData",
+            "label": "validatedAgainstData",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "SmartMeterAsset",
+            "source": "shift_forecast_data.owl"
+        },
+        "validatedBy": {
+            "iri": "http://shift-ontology.org/core#validatedBy",
+            "name": "validatedBy",
+            "label": "validatedBy",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "SmartMeterAsset",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "verifiedBy": {
+            "iri": "http://shift-ontology.org/core#verifiedBy",
+            "name": "verifiedBy",
+            "label": "verifiedBy",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "SensorAsset",
+            "source": "shift_thermal_inertia_service.owl"
+        }
+    },
+    "datatypeProperties": {
+        "accuracyClass": {
+            "iri": "http://shift-ontology.org/core#accuracyClass",
+            "name": "accuracyClass",
+            "label": "accuracyClass",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "string",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "accuracyRating_percent": {
+            "iri": "http://shift-ontology.org/core#accuracyRating_percent",
+            "name": "accuracyRating_percent",
+            "label": "accuracyRating_percent",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "decimal",
+            "source": "shift_sensor_asset.owl"
+        },
+        "activationNoticePeriod_min": {
+            "iri": "http://shift-ontology.org/core#activationNoticePeriod_min",
+            "name": "activationNoticePeriod_min",
+            "label": "activationNoticePeriod_min",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "integer",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "activationResponseTime_ms": {
+            "iri": "http://shift-ontology.org/core#activationResponseTime_ms",
+            "name": "activationResponseTime_ms",
+            "label": "activationResponseTime_ms",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "integer",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "activationSignalType": {
+            "iri": "http://shift-ontology.org/core#activationSignalType",
+            "name": "activationSignalType",
+            "label": "activationSignalType",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "string",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "activationTime_sec": {
+            "iri": "http://shift-ontology.org/core#activationTime_sec",
+            "name": "activationTime_sec",
+            "label": "activationTime_sec",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "integer",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "actorID": {
+            "iri": "http://shift-ontology.org/core#actorID",
+            "name": "actorID",
+            "label": "actorID",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "actorType": {
+            "iri": "http://shift-ontology.org/core#actorType",
+            "name": "actorType",
+            "label": "actorType",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "agreedFlexVolume_kWh": {
+            "iri": "http://shift-ontology.org/core#agreedFlexVolume_kWh",
+            "name": "agreedFlexVolume_kWh",
+            "label": "agreedFlexVolume_kWh",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "float",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "agreedPrice_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#agreedPrice_EURperkWh",
+            "name": "agreedPrice_EURperkWh",
+            "label": "agreedPrice_EURperkWh",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "float",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "algorithmVersion": {
+            "iri": "http://shift-ontology.org/core#algorithmVersion",
+            "name": "algorithmVersion",
+            "label": "algorithmVersion",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "string",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "allowsManualOverride": {
+            "iri": "http://shift-ontology.org/core#allowsManualOverride",
+            "name": "allowsManualOverride",
+            "label": "allowsManualOverride",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "boolean",
+            "source": "shift_control_asset.owl"
+        },
+        "applicableToUserType": {
+            "iri": "http://shift-ontology.org/core#applicableToUserType",
+            "name": "applicableToUserType",
+            "label": "applicableToUserType",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "string",
+            "source": "shift_tariff_plan.owl"
+        },
+        "applicableVoltageLevel": {
+            "iri": "http://shift-ontology.org/core#applicableVoltageLevel",
+            "name": "applicableVoltageLevel",
+            "label": "applicableVoltageLevel",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "string",
+            "source": "shift_tariff_plan.owl"
+        },
+        "assetID": {
+            "iri": "http://shift-ontology.org/core#assetID",
+            "name": "assetID",
+            "label": "assetID",
+            "comment": "",
+            "domain": "Asset",
+            "range": "string",
+            "source": "shift_detailed_asset.owl"
+        },
+        "availablePower_kW": {
+            "iri": "http://shift-ontology.org/core#availablePower_kW",
+            "name": "availablePower_kW",
+            "label": "availablePower_kW",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "float",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "baseRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#baseRate_EURperkWh",
+            "name": "baseRate_EURperkWh",
+            "label": "baseRate_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "baselineEnergyUse_kWhYr": {
+            "iri": "http://shift-ontology.org/core#baselineEnergyUse_kWhYr",
+            "name": "baselineEnergyUse_kWhYr",
+            "label": "baselineEnergyUse_kWhYr",
+            "comment": "",
+            "domain": "BuildingAsset",
+            "range": "float",
+            "source": "shift_detailed_asset.owl"
+        },
+        "baselineMethod": {
+            "iri": "http://shift-ontology.org/core#baselineMethod",
+            "name": "baselineMethod",
+            "label": "baselineMethod",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "string",
+            "source": "shift_flexibility_service.owl"
+        },
+        "billingFrequency": {
+            "iri": "http://shift-ontology.org/core#billingFrequency",
+            "name": "billingFrequency",
+            "label": "billingFrequency",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "string",
+            "source": "shift_tariff_plan.owl"
+        },
+        "btmFlexType": {
+            "iri": "http://example.org/shift#btmFlexType",
+            "name": "btmFlexType",
+            "label": "btmFlexType",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "buildingType": {
+            "iri": "http://shift-ontology.org/core#buildingType",
+            "name": "buildingType",
+            "label": "buildingType",
+            "comment": "",
+            "domain": "BuildingAsset",
+            "range": "string",
+            "source": "shift_detailed_asset.owl"
+        },
+        "carbonReduction_kgCO2eq": {
+            "iri": "http://example.org/shift#carbonReduction_kgCO2eq",
+            "name": "carbonReduction_kgCO2eq",
+            "label": "carbonReduction_kgCO2eq",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "certificationLevel": {
+            "iri": "http://shift-ontology.org/core#certificationLevel",
+            "name": "certificationLevel",
+            "label": "certificationLevel",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "clearedVolume_kWh": {
+            "iri": "http://shift-ontology.org/core#clearedVolume_kWh",
+            "name": "clearedVolume_kWh",
+            "label": "clearedVolume_kWh",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "float",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "clearingFrequency_min": {
+            "iri": "http://shift-ontology.org/core#clearingFrequency_min",
+            "name": "clearingFrequency_min",
+            "label": "clearingFrequency_min",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "integer",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "clearingMechanismID": {
+            "iri": "http://shift-ontology.org/core#clearingMechanismID",
+            "name": "clearingMechanismID",
+            "label": "clearingMechanismID",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "string",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "clearingPrice_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#clearingPrice_EURperkWh",
+            "name": "clearingPrice_EURperkWh",
+            "label": "clearingPrice_EURperkWh",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "float",
+            "source": "shift_trade_window.owl"
+        },
+        "clearingType": {
+            "iri": "http://shift-ontology.org/core#clearingType",
+            "name": "clearingType",
+            "label": "clearingType",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "string",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "codeURL": {
+            "iri": "http://shift-ontology.org/core#codeURL",
+            "name": "codeURL",
+            "label": "codeURL",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "anyURI",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "coefficientOfPerformance": {
+            "iri": "http://shift-ontology.org/core#coefficientOfPerformance",
+            "name": "coefficientOfPerformance",
+            "label": "coefficientOfPerformance",
+            "comment": "",
+            "domain": "ThermalAsset",
+            "range": "decimal",
+            "source": "shift_detailed_asset.owl"
+        },
+        "comfortBand_Celsius": {
+            "iri": "http://shift-ontology.org/core#comfortBand_Celsius",
+            "name": "comfortBand_Celsius",
+            "label": "comfortBand_Celsius",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "string",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "comfortImpactAcknowledged": {
+            "iri": "http://example.org/shift#comfortImpactAcknowledged",
+            "name": "comfortImpactAcknowledged",
+            "label": "comfortImpactAcknowledged",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "comfortImpactScore": {
+            "iri": "http://shift-ontology.org/core#comfortImpactScore",
+            "name": "comfortImpactScore",
+            "label": "comfortImpactScore",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "decimal",
+            "source": "shift_flexibility_service.owl"
+        },
+        "committedPower_kW": {
+            "iri": "http://shift-ontology.org/core#committedPower_kW",
+            "name": "committedPower_kW",
+            "label": "committedPower_kW",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "float",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "complianceStatus": {
+            "iri": "http://shift-ontology.org/core#complianceStatus",
+            "name": "complianceStatus",
+            "label": "complianceStatus",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "confidenceInterval_percent": {
+            "iri": "http://shift-ontology.org/core#confidenceInterval_percent",
+            "name": "confidenceInterval_percent",
+            "label": "confidenceInterval_percent",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "decimal",
+            "source": "shift_forecast_data.owl"
+        },
+        "confidenceScore": {
+            "iri": "http://shift-ontology.org/core#confidenceScore",
+            "name": "confidenceScore",
+            "label": "confidenceScore",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "decimal",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "congestionRiskScore": {
+            "iri": "http://shift-ontology.org/core#congestionRiskScore",
+            "name": "congestionRiskScore",
+            "label": "congestionRiskScore",
+            "comment": "",
+            "domain": "Node",
+            "range": "decimal",
+            "source": "shift_node.owl"
+        },
+        "consentStatus": {
+            "iri": "http://shift-ontology.org/core#consentStatus",
+            "name": "consentStatus",
+            "label": "consentStatus",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "string",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "contractEndTime": {
+            "iri": "http://shift-ontology.org/core#contractEndTime",
+            "name": "contractEndTime",
+            "label": "contractEndTime",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "dateTime",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "contractID": {
+            "iri": "http://shift-ontology.org/core#contractID",
+            "name": "contractID",
+            "label": "contractID",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "string",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "contractStartTime": {
+            "iri": "http://shift-ontology.org/core#contractStartTime",
+            "name": "contractStartTime",
+            "label": "contractStartTime",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "dateTime",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "contractStatus": {
+            "iri": "http://shift-ontology.org/core#contractStatus",
+            "name": "contractStatus",
+            "label": "contractStatus",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "string",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "contractType": {
+            "iri": "http://shift-ontology.org/core#contractType",
+            "name": "contractType",
+            "label": "contractType",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "string",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "contractedDuration_min": {
+            "iri": "http://shift-ontology.org/core#contractedDuration_min",
+            "name": "contractedDuration_min",
+            "label": "contractedDuration_min",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "integer",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "controlAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#controlAccuracy_percent",
+            "name": "controlAccuracy_percent",
+            "label": "controlAccuracy_percent",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "decimal",
+            "source": "shift_control_asset.owl"
+        },
+        "controlAlgorithmType": {
+            "iri": "http://shift-ontology.org/core#controlAlgorithmType",
+            "name": "controlAlgorithmType",
+            "label": "controlAlgorithmType",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "string",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "controlAssetID": {
+            "iri": "http://shift-ontology.org/core#controlAssetID",
+            "name": "controlAssetID",
+            "label": "controlAssetID",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "string",
+            "source": "shift_control_asset.owl"
+        },
+        "controlAssetType": {
+            "iri": "http://shift-ontology.org/core#controlAssetType",
+            "name": "controlAssetType",
+            "label": "controlAssetType",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "string",
+            "source": "shift_control_asset.owl"
+        },
+        "controlStrategy": {
+            "iri": "http://shift-ontology.org/core#controlStrategy",
+            "name": "controlStrategy",
+            "label": "controlStrategy",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "string",
+            "source": "shift_control_asset.owl"
+        },
+        "country": {
+            "iri": "http://shift-ontology.org/core#country",
+            "name": "country",
+            "label": "country",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "createdByAutomation": {
+            "iri": "http://shift-ontology.org/core#createdByAutomation",
+            "name": "createdByAutomation",
+            "label": "createdByAutomation",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "boolean",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "createdBySystem": {
+            "iri": "http://shift-ontology.org/core#createdBySystem",
+            "name": "createdBySystem",
+            "label": "createdBySystem",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "boolean",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "criticalPeakRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#criticalPeakRate_EURperkWh",
+            "name": "criticalPeakRate_EURperkWh",
+            "label": "criticalPeakRate_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "customerOptOutAvailable": {
+            "iri": "http://shift-ontology.org/core#customerOptOutAvailable",
+            "name": "customerOptOutAvailable",
+            "label": "customerOptOutAvailable",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "boolean",
+            "source": "shift_demand_response_service.owl"
+        },
+        "dataExportFormat": {
+            "iri": "http://shift-ontology.org/core#dataExportFormat",
+            "name": "dataExportFormat",
+            "label": "dataExportFormat",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "string",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "dataFileURL": {
+            "iri": "http://shift-ontology.org/core#dataFileURL",
+            "name": "dataFileURL",
+            "label": "dataFileURL",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "anyURI",
+            "source": "shift_forecast_data.owl"
+        },
+        "dataFrequency_sec": {
+            "iri": "http://shift-ontology.org/core#dataFrequency_sec",
+            "name": "dataFrequency_sec",
+            "label": "dataFrequency_sec",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "integer",
+            "source": "shift_sensor_asset.owl"
+        },
+        "dispatchAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#dispatchAccuracy_percent",
+            "name": "dispatchAccuracy_percent",
+            "label": "dispatchAccuracy_percent",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "decimal",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "dispatchPriorityLevel": {
+            "iri": "http://shift-ontology.org/core#dispatchPriorityLevel",
+            "name": "dispatchPriorityLevel",
+            "label": "dispatchPriorityLevel",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "integer",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "drType": {
+            "iri": "http://shift-ontology.org/core#drType",
+            "name": "drType",
+            "label": "drType",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "string",
+            "source": "shift_demand_response_service.owl"
+        },
+        "duration_min": {
+            "iri": "http://shift-ontology.org/core#duration_min",
+            "name": "duration_min",
+            "label": "duration_min",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "integer",
+            "source": "shift_trade_window.owl"
+        },
+        "endTime": {
+            "iri": "http://shift-ontology.org/core#endTime",
+            "name": "endTime",
+            "label": "endTime",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "dateTime",
+            "source": "shift_trade_window.owl"
+        },
+        "energyCommitted_kWh": {
+            "iri": "http://shift-ontology.org/core#energyCommitted_kWh",
+            "name": "energyCommitted_kWh",
+            "label": "energyCommitted_kWh",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "float",
+            "source": "shift_trade_window.owl"
+        },
+        "energySaved_kWh": {
+            "iri": "http://example.org/shift#energySaved_kWh",
+            "name": "energySaved_kWh",
+            "label": "energySaved_kWh",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "energyVolume_kWh": {
+            "iri": "http://shift-ontology.org/core#energyVolume_kWh",
+            "name": "energyVolume_kWh",
+            "label": "energyVolume_kWh",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "float",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "equipmentType": {
+            "iri": "http://shift-ontology.org/core#equipmentType",
+            "name": "equipmentType",
+            "label": "equipmentType",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "string",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "eventNotificationTime_min": {
+            "iri": "http://shift-ontology.org/core#eventNotificationTime_min",
+            "name": "eventNotificationTime_min",
+            "label": "eventNotificationTime_min",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "integer",
+            "source": "shift_demand_response_service.owl"
+        },
+        "failureReason": {
+            "iri": "http://shift-ontology.org/core#failureReason",
+            "name": "failureReason",
+            "label": "failureReason",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "string",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "firmwareVersion": {
+            "iri": "http://shift-ontology.org/core#firmwareVersion",
+            "name": "firmwareVersion",
+            "label": "firmwareVersion",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "string",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "floorArea_m2": {
+            "iri": "http://shift-ontology.org/core#floorArea_m2",
+            "name": "floorArea_m2",
+            "label": "floorArea_m2",
+            "comment": "",
+            "domain": "BuildingAsset",
+            "range": "float",
+            "source": "shift_detailed_asset.owl"
+        },
+        "forecastAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#forecastAccuracy_percent",
+            "name": "forecastAccuracy_percent",
+            "label": "forecastAccuracy_percent",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "decimal",
+            "source": "shift_forecast_data.owl"
+        },
+        "forecastDataHash": {
+            "iri": "http://shift-ontology.org/core#forecastDataHash",
+            "name": "forecastDataHash",
+            "label": "forecastDataHash",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "string",
+            "source": "shift_forecast_data.owl"
+        },
+        "forecastID": {
+            "iri": "http://shift-ontology.org/core#forecastID",
+            "name": "forecastID",
+            "label": "forecastID",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "string",
+            "source": "shift_forecast_data.owl"
+        },
+        "forecastType": {
+            "iri": "http://shift-ontology.org/core#forecastType",
+            "name": "forecastType",
+            "label": "forecastType",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "string",
+            "source": "shift_forecast_data.owl"
+        },
+        "frequencyDeviationThreshold_Hz": {
+            "iri": "http://shift-ontology.org/core#frequencyDeviationThreshold_Hz",
+            "name": "frequencyDeviationThreshold_Hz",
+            "label": "frequencyDeviationThreshold_Hz",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "decimal",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "frequencyResponseType": {
+            "iri": "http://shift-ontology.org/core#frequencyResponseType",
+            "name": "frequencyResponseType",
+            "label": "frequencyResponseType",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "string",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "governanceModel": {
+            "iri": "http://shift-ontology.org/core#governanceModel",
+            "name": "governanceModel",
+            "label": "governanceModel",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "granularity_sec": {
+            "iri": "http://shift-ontology.org/core#granularity_sec",
+            "name": "granularity_sec",
+            "label": "granularity_sec",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "integer",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "hasActivationPenalty": {
+            "iri": "http://shift-ontology.org/core#hasActivationPenalty",
+            "name": "hasActivationPenalty",
+            "label": "hasActivationPenalty",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "boolean",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "incentiveBonus_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#incentiveBonus_EURperkWh",
+            "name": "incentiveBonus_EURperkWh",
+            "label": "incentiveBonus_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "incentiveRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#incentiveRate_EURperkWh",
+            "name": "incentiveRate_EURperkWh",
+            "label": "incentiveRate_EURperkWh",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "float",
+            "source": "shift_demand_response_service.owl"
+        },
+        "includesEquityWeighting": {
+            "iri": "http://shift-ontology.org/core#includesEquityWeighting",
+            "name": "includesEquityWeighting",
+            "label": "includesEquityWeighting",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "boolean",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "installationDate": {
+            "iri": "http://shift-ontology.org/core#installationDate",
+            "name": "installationDate",
+            "label": "installationDate",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "dateTime",
+            "source": "shift_sensor_asset.owl"
+        },
+        "installedCapacity_kW": {
+            "iri": "http://shift-ontology.org/core#installedCapacity_kW",
+            "name": "installedCapacity_kW",
+            "label": "installedCapacity_kW",
+            "comment": "",
+            "domain": "GenerationAsset",
+            "range": "float",
+            "source": "shift_detailed_asset.owl"
+        },
+        "interoperabilityLevel": {
+            "iri": "http://shift-ontology.org/core#interoperabilityLevel",
+            "name": "interoperabilityLevel",
+            "label": "interoperabilityLevel",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "isActive": {
+            "iri": "http://shift-ontology.org/core#isActive",
+            "name": "isActive",
+            "label": "isActive",
+            "comment": "",
+            "domain": "Actor",
+            "range": "boolean",
+            "source": "shift_detailed_actor.owl"
+        },
+        "isAutoRenewable": {
+            "iri": "http://shift-ontology.org/core#isAutoRenewable",
+            "name": "isAutoRenewable",
+            "label": "isAutoRenewable",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "boolean",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "isAutomated": {
+            "iri": "http://shift-ontology.org/core#isAutomated",
+            "name": "isAutomated",
+            "label": "isAutomated",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "boolean",
+            "source": "shift_flexibility_service.owl"
+        },
+        "isAutonomous": {
+            "iri": "http://shift-ontology.org/core#isAutonomous",
+            "name": "isAutonomous",
+            "label": "isAutonomous",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "boolean",
+            "source": "shift_control_asset.owl"
+        },
+        "isBatteryOptimized": {
+            "iri": "http://example.org/shift#isBatteryOptimized",
+            "name": "isBatteryOptimized",
+            "label": "isBatteryOptimized",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "isBatteryPowered": {
+            "iri": "http://shift-ontology.org/core#isBatteryPowered",
+            "name": "isBatteryPowered",
+            "label": "isBatteryPowered",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "boolean",
+            "source": "shift_sensor_asset.owl"
+        },
+        "isBiDirectional": {
+            "iri": "http://shift-ontology.org/core#isBiDirectional",
+            "name": "isBiDirectional",
+            "label": "isBiDirectional",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "isBidirectional": {
+            "iri": "http://shift-ontology.org/core#isBidirectional",
+            "name": "isBidirectional",
+            "label": "isBidirectional",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "boolean",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "isBidirectionalReactiveSupport": {
+            "iri": "http://shift-ontology.org/core#isBidirectionalReactiveSupport",
+            "name": "isBidirectionalReactiveSupport",
+            "label": "isBidirectionalReactiveSupport",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "boolean",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "isBilateralContractAllowed": {
+            "iri": "http://shift-ontology.org/core#isBilateralContractAllowed",
+            "name": "isBilateralContractAllowed",
+            "label": "isBilateralContractAllowed",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "boolean",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "isClearingEngineDistributed": {
+            "iri": "http://shift-ontology.org/core#isClearingEngineDistributed",
+            "name": "isClearingEngineDistributed",
+            "label": "isClearingEngineDistributed",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "boolean",
+            "source": "shift_transactive_platform.owl"
+        },
+        "isCoOptimizedWithElectricLoad": {
+            "iri": "http://shift-ontology.org/core#isCoOptimizedWithElectricLoad",
+            "name": "isCoOptimizedWithElectricLoad",
+            "label": "isCoOptimizedWithElectricLoad",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "boolean",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "isCommunityModerated": {
+            "iri": "http://shift-ontology.org/core#isCommunityModerated",
+            "name": "isCommunityModerated",
+            "label": "isCommunityModerated",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "boolean",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "isCongestionPoint": {
+            "iri": "http://shift-ontology.org/core#isCongestionPoint",
+            "name": "isCongestionPoint",
+            "label": "isCongestionPoint",
+            "comment": "",
+            "domain": "Node",
+            "range": "boolean",
+            "source": "shift_node.owl"
+        },
+        "isContinuousResponse": {
+            "iri": "http://shift-ontology.org/core#isContinuousResponse",
+            "name": "isContinuousResponse",
+            "label": "isContinuousResponse",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "boolean",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "isCyberSecure": {
+            "iri": "http://shift-ontology.org/core#isCyberSecure",
+            "name": "isCyberSecure",
+            "label": "isCyberSecure",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "boolean",
+            "source": "shift_control_asset.owl"
+        },
+        "isDecentralizedExecution": {
+            "iri": "http://shift-ontology.org/core#isDecentralizedExecution",
+            "name": "isDecentralizedExecution",
+            "label": "isDecentralizedExecution",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "boolean",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "isDispatchable": {
+            "iri": "http://shift-ontology.org/core#isDispatchable",
+            "name": "isDispatchable",
+            "label": "isDispatchable",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "boolean",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "isDynamic": {
+            "iri": "http://shift-ontology.org/core#isDynamic",
+            "name": "isDynamic",
+            "label": "isDynamic",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "boolean",
+            "source": "shift_tariff_plan.owl"
+        },
+        "isEdgeDeployed": {
+            "iri": "http://shift-ontology.org/core#isEdgeDeployed",
+            "name": "isEdgeDeployed",
+            "label": "isEdgeDeployed",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "boolean",
+            "source": "shift_control_asset.owl"
+        },
+        "isExecutedOffMarket": {
+            "iri": "http://shift-ontology.org/core#isExecutedOffMarket",
+            "name": "isExecutedOffMarket",
+            "label": "isExecutedOffMarket",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "boolean",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "isFaultDetected": {
+            "iri": "http://shift-ontology.org/core#isFaultDetected",
+            "name": "isFaultDetected",
+            "label": "isFaultDetected",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "boolean",
+            "source": "shift_sensor_asset.owl"
+        },
+        "isFullyLocal": {
+            "iri": "http://example.org/shift#isFullyLocal",
+            "name": "isFullyLocal",
+            "label": "isFullyLocal",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "isIndoorSensor": {
+            "iri": "http://shift-ontology.org/core#isIndoorSensor",
+            "name": "isIndoorSensor",
+            "label": "isIndoorSensor",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "boolean",
+            "source": "shift_sensor_asset.owl"
+        },
+        "isInteroperable": {
+            "iri": "http://shift-ontology.org/core#isInteroperable",
+            "name": "isInteroperable",
+            "label": "isInteroperable",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "boolean",
+            "source": "shift_control_asset.owl"
+        },
+        "isInterruptible": {
+            "iri": "http://shift-ontology.org/core#isInterruptible",
+            "name": "isInterruptible",
+            "label": "isInterruptible",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "boolean",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "isIslandable": {
+            "iri": "http://shift-ontology.org/core#isIslandable",
+            "name": "isIslandable",
+            "label": "isIslandable",
+            "comment": "",
+            "domain": "Node",
+            "range": "boolean",
+            "source": "shift_node.owl"
+        },
+        "isLocationConstrained": {
+            "iri": "http://shift-ontology.org/core#isLocationConstrained",
+            "name": "isLocationConstrained",
+            "label": "isLocationConstrained",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "boolean",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "isManualOverrideAllowed": {
+            "iri": "http://shift-ontology.org/core#isManualOverrideAllowed",
+            "name": "isManualOverrideAllowed",
+            "label": "isManualOverrideAllowed",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "boolean",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "isMarketClearingWindow": {
+            "iri": "http://shift-ontology.org/core#isMarketClearingWindow",
+            "name": "isMarketClearingWindow",
+            "label": "isMarketClearingWindow",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "boolean",
+            "source": "shift_trade_window.owl"
+        },
+        "isOccupancyAware": {
+            "iri": "http://shift-ontology.org/core#isOccupancyAware",
+            "name": "isOccupancyAware",
+            "label": "isOccupancyAware",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "boolean",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "isPayAsBid": {
+            "iri": "http://shift-ontology.org/core#isPayAsBid",
+            "name": "isPayAsBid",
+            "label": "isPayAsBid",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "boolean",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "isPeerTradeEnabled": {
+            "iri": "http://shift-ontology.org/core#isPeerTradeEnabled",
+            "name": "isPeerTradeEnabled",
+            "label": "isPeerTradeEnabled",
+            "comment": "",
+            "domain": "Node",
+            "range": "boolean",
+            "source": "shift_node.owl"
+        },
+        "isPermissioned": {
+            "iri": "http://shift-ontology.org/core#isPermissioned",
+            "name": "isPermissioned",
+            "label": "isPermissioned",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "boolean",
+            "source": "shift_transactive_platform.owl"
+        },
+        "isPrequalified": {
+            "iri": "http://shift-ontology.org/core#isPrequalified",
+            "name": "isPrequalified",
+            "label": "isPrequalified",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "boolean",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "isProbabilistic": {
+            "iri": "http://shift-ontology.org/core#isProbabilistic",
+            "name": "isProbabilistic",
+            "label": "isProbabilistic",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "boolean",
+            "source": "shift_forecast_data.owl"
+        },
+        "isRegulatorApproved": {
+            "iri": "http://shift-ontology.org/core#isRegulatorApproved",
+            "name": "isRegulatorApproved",
+            "label": "isRegulatorApproved",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "boolean",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "isRemoteReadable": {
+            "iri": "http://shift-ontology.org/core#isRemoteReadable",
+            "name": "isRemoteReadable",
+            "label": "isRemoteReadable",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "isRevenueGrade": {
+            "iri": "http://shift-ontology.org/core#isRevenueGrade",
+            "name": "isRevenueGrade",
+            "label": "isRevenueGrade",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "isRollingWindow": {
+            "iri": "http://shift-ontology.org/core#isRollingWindow",
+            "name": "isRollingWindow",
+            "label": "isRollingWindow",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "boolean",
+            "source": "shift_trade_window.owl"
+        },
+        "isSmartContract": {
+            "iri": "http://shift-ontology.org/core#isSmartContract",
+            "name": "isSmartContract",
+            "label": "isSmartContract",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "boolean",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "isSmartContractBased": {
+            "iri": "http://shift-ontology.org/core#isSmartContractBased",
+            "name": "isSmartContractBased",
+            "label": "isSmartContractBased",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "boolean",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "isStrategicReserve": {
+            "iri": "http://shift-ontology.org/core#isStrategicReserve",
+            "name": "isStrategicReserve",
+            "label": "isStrategicReserve",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "boolean",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "isTamperDetected": {
+            "iri": "http://shift-ontology.org/core#isTamperDetected",
+            "name": "isTamperDetected",
+            "label": "isTamperDetected",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "isTransparentLogic": {
+            "iri": "http://shift-ontology.org/core#isTransparentLogic",
+            "name": "isTransparentLogic",
+            "label": "isTransparentLogic",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "boolean",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "isUsedForSettlement": {
+            "iri": "http://shift-ontology.org/core#isUsedForSettlement",
+            "name": "isUsedForSettlement",
+            "label": "isUsedForSettlement",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "isUsedForValidation": {
+            "iri": "http://shift-ontology.org/core#isUsedForValidation",
+            "name": "isUsedForValidation",
+            "label": "isUsedForValidation",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "boolean",
+            "source": "shift_sensor_asset.owl"
+        },
+        "isUsedInDecisionMaking": {
+            "iri": "http://shift-ontology.org/core#isUsedInDecisionMaking",
+            "name": "isUsedInDecisionMaking",
+            "label": "isUsedInDecisionMaking",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "boolean",
+            "source": "shift_forecast_data.owl"
+        },
+        "isUserConfigurable": {
+            "iri": "http://example.org/shift#isUserConfigurable",
+            "name": "isUserConfigurable",
+            "label": "isUserConfigurable",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "isUserSelectable": {
+            "iri": "http://shift-ontology.org/core#isUserSelectable",
+            "name": "isUserSelectable",
+            "label": "isUserSelectable",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "boolean",
+            "source": "shift_tariff_plan.owl"
+        },
+        "isValid": {
+            "iri": "http://shift-ontology.org/core#isValid",
+            "name": "isValid",
+            "label": "isValid",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "boolean",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "isValidated": {
+            "iri": "http://shift-ontology.org/core#isValidated",
+            "name": "isValidated",
+            "label": "isValidated",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "boolean",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "isValidationRequired": {
+            "iri": "http://shift-ontology.org/core#isValidationRequired",
+            "name": "isValidationRequired",
+            "label": "isValidationRequired",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "boolean",
+            "source": "shift_trade_window.owl"
+        },
+        "isWireless": {
+            "iri": "http://shift-ontology.org/core#isWireless",
+            "name": "isWireless",
+            "label": "isWireless",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "boolean",
+            "source": "shift_sensor_asset.owl"
+        },
+        "lastActivatedTimestamp": {
+            "iri": "http://shift-ontology.org/core#lastActivatedTimestamp",
+            "name": "lastActivatedTimestamp",
+            "label": "lastActivatedTimestamp",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "dateTime",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "lastAuditDate": {
+            "iri": "http://shift-ontology.org/core#lastAuditDate",
+            "name": "lastAuditDate",
+            "label": "lastAuditDate",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "dateTime",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "lastCalibrationDate": {
+            "iri": "http://shift-ontology.org/core#lastCalibrationDate",
+            "name": "lastCalibrationDate",
+            "label": "lastCalibrationDate",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "dateTime",
+            "source": "shift_sensor_asset.owl"
+        },
+        "lastCongestionEvent": {
+            "iri": "http://shift-ontology.org/core#lastCongestionEvent",
+            "name": "lastCongestionEvent",
+            "label": "lastCongestionEvent",
+            "comment": "",
+            "domain": "Node",
+            "range": "dateTime",
+            "source": "shift_node.owl"
+        },
+        "lastDataCaptureTime": {
+            "iri": "http://shift-ontology.org/core#lastDataCaptureTime",
+            "name": "lastDataCaptureTime",
+            "label": "lastDataCaptureTime",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "dateTime",
+            "source": "shift_sensor_asset.owl"
+        },
+        "lastLocalAdjustmentTime": {
+            "iri": "http://example.org/shift#lastLocalAdjustmentTime",
+            "name": "lastLocalAdjustmentTime",
+            "label": "lastLocalAdjustmentTime",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "lastMaintenanceDate": {
+            "iri": "http://shift-ontology.org/core#lastMaintenanceDate",
+            "name": "lastMaintenanceDate",
+            "label": "lastMaintenanceDate",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "dateTime",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "lastMarketParticipationTime": {
+            "iri": "http://shift-ontology.org/core#lastMarketParticipationTime",
+            "name": "lastMarketParticipationTime",
+            "label": "lastMarketParticipationTime",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "dateTime",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "lastReadTime": {
+            "iri": "http://shift-ontology.org/core#lastReadTime",
+            "name": "lastReadTime",
+            "label": "lastReadTime",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "dateTime",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "lastResponseTimestamp": {
+            "iri": "http://shift-ontology.org/core#lastResponseTimestamp",
+            "name": "lastResponseTimestamp",
+            "label": "lastResponseTimestamp",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "dateTime",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "lastUpdateTime": {
+            "iri": "http://shift-ontology.org/core#lastUpdateTime",
+            "name": "lastUpdateTime",
+            "label": "lastUpdateTime",
+            "comment": "",
+            "domain": "ControlAsset",
+            "range": "dateTime",
+            "source": "shift_control_asset.owl"
+        },
+        "lastUpdatedAt": {
+            "iri": "http://shift-ontology.org/core#lastUpdatedAt",
+            "name": "lastUpdatedAt",
+            "label": "lastUpdatedAt",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "dateTime",
+            "source": "shift_transactive_platform.owl"
+        },
+        "latitude": {
+            "iri": "http://shift-ontology.org/core#latitude",
+            "name": "latitude",
+            "label": "latitude",
+            "comment": "",
+            "domain": "Node",
+            "range": "decimal",
+            "source": "shift_node.owl"
+        },
+        "longitude": {
+            "iri": "http://shift-ontology.org/core#longitude",
+            "name": "longitude",
+            "label": "longitude",
+            "comment": "",
+            "domain": "Node",
+            "range": "decimal",
+            "source": "shift_node.owl"
+        },
+        "marketFlexType": {
+            "iri": "http://shift-ontology.org/core#marketFlexType",
+            "name": "marketFlexType",
+            "label": "marketFlexType",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "string",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "marketRole": {
+            "iri": "http://shift-ontology.org/core#marketRole",
+            "name": "marketRole",
+            "label": "marketRole",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "marketType": {
+            "iri": "http://shift-ontology.org/core#marketType",
+            "name": "marketType",
+            "label": "marketType",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "maxThermalShift_kWh": {
+            "iri": "http://shift-ontology.org/core#maxThermalShift_kWh",
+            "name": "maxThermalShift_kWh",
+            "label": "maxThermalShift_kWh",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "float",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "maximumCurtailment_kW": {
+            "iri": "http://shift-ontology.org/core#maximumCurtailment_kW",
+            "name": "maximumCurtailment_kW",
+            "label": "maximumCurtailment_kW",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "float",
+            "source": "shift_demand_response_service.owl"
+        },
+        "maximumDuration_min": {
+            "iri": "http://shift-ontology.org/core#maximumDuration_min",
+            "name": "maximumDuration_min",
+            "label": "maximumDuration_min",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "integer",
+            "source": "shift_flexibility_service.owl"
+        },
+        "meterType": {
+            "iri": "http://shift-ontology.org/core#meterType",
+            "name": "meterType",
+            "label": "meterType",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "string",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "minimumAvailabilityWindow_hr": {
+            "iri": "http://shift-ontology.org/core#minimumAvailabilityWindow_hr",
+            "name": "minimumAvailabilityWindow_hr",
+            "label": "minimumAvailabilityWindow_hr",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "float",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "minimumCurtailment_kW": {
+            "iri": "http://shift-ontology.org/core#minimumCurtailment_kW",
+            "name": "minimumCurtailment_kW",
+            "label": "minimumCurtailment_kW",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "float",
+            "source": "shift_demand_response_service.owl"
+        },
+        "minimumDeliveryVolume_kWh": {
+            "iri": "http://shift-ontology.org/core#minimumDeliveryVolume_kWh",
+            "name": "minimumDeliveryVolume_kWh",
+            "label": "minimumDeliveryVolume_kWh",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "float",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "minimumDuration_min": {
+            "iri": "http://shift-ontology.org/core#minimumDuration_min",
+            "name": "minimumDuration_min",
+            "label": "minimumDuration_min",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "integer",
+            "source": "shift_flexibility_service.owl"
+        },
+        "nodeID": {
+            "iri": "http://shift-ontology.org/core#nodeID",
+            "name": "nodeID",
+            "label": "nodeID",
+            "comment": "",
+            "domain": "Node",
+            "range": "string",
+            "source": "shift_node.owl"
+        },
+        "nodeType": {
+            "iri": "http://shift-ontology.org/core#nodeType",
+            "name": "nodeType",
+            "label": "nodeType",
+            "comment": "",
+            "domain": "Node",
+            "range": "string",
+            "source": "shift_node.owl"
+        },
+        "offPeakRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#offPeakRate_EURperkWh",
+            "name": "offPeakRate_EURperkWh",
+            "label": "offPeakRate_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "offeredVolume_kWh": {
+            "iri": "http://shift-ontology.org/core#offeredVolume_kWh",
+            "name": "offeredVolume_kWh",
+            "label": "offeredVolume_kWh",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "float",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "operatingStatus": {
+            "iri": "http://shift-ontology.org/core#operatingStatus",
+            "name": "operatingStatus",
+            "label": "operatingStatus",
+            "comment": "",
+            "domain": "Asset",
+            "range": "string",
+            "source": "shift_detailed_asset.owl"
+        },
+        "optInWindow_min": {
+            "iri": "http://shift-ontology.org/core#optInWindow_min",
+            "name": "optInWindow_min",
+            "label": "optInWindow_min",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "integer",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "optOutWindow_min": {
+            "iri": "http://example.org/shift#optOutWindow_min",
+            "name": "optOutWindow_min",
+            "label": "optOutWindow_min",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "participationEndDate": {
+            "iri": "http://shift-ontology.org/core#participationEndDate",
+            "name": "participationEndDate",
+            "label": "participationEndDate",
+            "comment": "",
+            "domain": "Actor",
+            "range": "date",
+            "source": "shift_detailed_actor.owl"
+        },
+        "participationStartDate": {
+            "iri": "http://shift-ontology.org/core#participationStartDate",
+            "name": "participationStartDate",
+            "label": "participationStartDate",
+            "comment": "",
+            "domain": "Actor",
+            "range": "date",
+            "source": "shift_detailed_actor.owl"
+        },
+        "paymentModel": {
+            "iri": "http://shift-ontology.org/core#paymentModel",
+            "name": "paymentModel",
+            "label": "paymentModel",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "string",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "peakRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#peakRate_EURperkWh",
+            "name": "peakRate_EURperkWh",
+            "label": "peakRate_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "peerFlexType": {
+            "iri": "http://shift-ontology.org/core#peerFlexType",
+            "name": "peerFlexType",
+            "label": "peerFlexType",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "string",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "peerMatchingAlgorithm": {
+            "iri": "http://shift-ontology.org/core#peerMatchingAlgorithm",
+            "name": "peerMatchingAlgorithm",
+            "label": "peerMatchingAlgorithm",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "string",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "penaltyRate_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#penaltyRate_EURperkWh",
+            "name": "penaltyRate_EURperkWh",
+            "label": "penaltyRate_EURperkWh",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "float",
+            "source": "shift_tariff_plan.owl"
+        },
+        "platformID": {
+            "iri": "http://shift-ontology.org/core#platformID",
+            "name": "platformID",
+            "label": "platformID",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "platformName": {
+            "iri": "http://shift-ontology.org/core#platformName",
+            "name": "platformName",
+            "label": "platformName",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "platformRegion": {
+            "iri": "http://shift-ontology.org/core#platformRegion",
+            "name": "platformRegion",
+            "label": "platformRegion",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "string",
+            "source": "shift_transactive_platform.owl"
+        },
+        "powerFactorRange": {
+            "iri": "http://shift-ontology.org/core#powerFactorRange",
+            "name": "powerFactorRange",
+            "label": "powerFactorRange",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "string",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "powerRating_kW": {
+            "iri": "http://shift-ontology.org/core#powerRating_kW",
+            "name": "powerRating_kW",
+            "label": "powerRating_kW",
+            "comment": "",
+            "domain": "StorageAsset",
+            "range": "float",
+            "source": "shift_detailed_asset.owl"
+        },
+        "pricePerUnit_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#pricePerUnit_EURperkWh",
+            "name": "pricePerUnit_EURperkWh",
+            "label": "pricePerUnit_EURperkWh",
+            "comment": "",
+            "domain": "FlexibilityContract",
+            "range": "float",
+            "source": "shift_flexibility_contract.owl"
+        },
+        "price_EURperkWh": {
+            "iri": "http://shift-ontology.org/core#price_EURperkWh",
+            "name": "price_EURperkWh",
+            "label": "price_EURperkWh",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "float",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "priorityLevel": {
+            "iri": "http://shift-ontology.org/core#priorityLevel",
+            "name": "priorityLevel",
+            "label": "priorityLevel",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "integer",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "priorityScore": {
+            "iri": "http://shift-ontology.org/core#priorityScore",
+            "name": "priorityScore",
+            "label": "priorityScore",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "decimal",
+            "source": "shift_trade_window.owl"
+        },
+        "reactivePowerCapacity_kVAR": {
+            "iri": "http://shift-ontology.org/core#reactivePowerCapacity_kVAR",
+            "name": "reactivePowerCapacity_kVAR",
+            "label": "reactivePowerCapacity_kVAR",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "float",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "region": {
+            "iri": "http://shift-ontology.org/core#region",
+            "name": "region",
+            "label": "region",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "registrationNumber": {
+            "iri": "http://shift-ontology.org/core#registrationNumber",
+            "name": "registrationNumber",
+            "label": "registrationNumber",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "regulationAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#regulationAccuracy_percent",
+            "name": "regulationAccuracy_percent",
+            "label": "regulationAccuracy_percent",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "decimal",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "reliabilityScore": {
+            "iri": "http://shift-ontology.org/core#reliabilityScore",
+            "name": "reliabilityScore",
+            "label": "reliabilityScore",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "decimal",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "reservePowerAvailable_kW": {
+            "iri": "http://shift-ontology.org/core#reservePowerAvailable_kW",
+            "name": "reservePowerAvailable_kW",
+            "label": "reservePowerAvailable_kW",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "float",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "reserveType": {
+            "iri": "http://shift-ontology.org/core#reserveType",
+            "name": "reserveType",
+            "label": "reserveType",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "string",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "responseAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#responseAccuracy_percent",
+            "name": "responseAccuracy_percent",
+            "label": "responseAccuracy_percent",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "decimal",
+            "source": "shift_flexibility_service.owl"
+        },
+        "responseTime_ms": {
+            "iri": "http://shift-ontology.org/core#responseTime_ms",
+            "name": "responseTime_ms",
+            "label": "responseTime_ms",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "integer",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "responseTime_sec": {
+            "iri": "http://shift-ontology.org/core#responseTime_sec",
+            "name": "responseTime_sec",
+            "label": "responseTime_sec",
+            "comment": "",
+            "domain": "LoadAsset",
+            "range": "integer",
+            "source": "shift_detailed_asset.owl"
+        },
+        "scheduleID": {
+            "iri": "http://shift-ontology.org/core#scheduleID",
+            "name": "scheduleID",
+            "label": "scheduleID",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "string",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "scheduleType": {
+            "iri": "http://shift-ontology.org/core#scheduleType",
+            "name": "scheduleType",
+            "label": "scheduleType",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "string",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "scheduledActivation": {
+            "iri": "http://shift-ontology.org/core#scheduledActivation",
+            "name": "scheduledActivation",
+            "label": "scheduledActivation",
+            "comment": "",
+            "domain": "DemandResponseService",
+            "range": "boolean",
+            "source": "shift_demand_response_service.owl"
+        },
+        "sensorID": {
+            "iri": "http://shift-ontology.org/core#sensorID",
+            "name": "sensorID",
+            "label": "sensorID",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "string",
+            "source": "shift_sensor_asset.owl"
+        },
+        "sensorType": {
+            "iri": "http://shift-ontology.org/core#sensorType",
+            "name": "sensorType",
+            "label": "sensorType",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "string",
+            "source": "shift_sensor_asset.owl"
+        },
+        "serviceID": {
+            "iri": "http://shift-ontology.org/core#serviceID",
+            "name": "serviceID",
+            "label": "serviceID",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "string",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "settlementInterval_min": {
+            "iri": "http://shift-ontology.org/core#settlementInterval_min",
+            "name": "settlementInterval_min",
+            "label": "settlementInterval_min",
+            "comment": "",
+            "domain": "FrequencyRegulationService",
+            "range": "integer",
+            "source": "shift_frequency_regulation_service.owl"
+        },
+        "settlementStatus": {
+            "iri": "http://shift-ontology.org/core#settlementStatus",
+            "name": "settlementStatus",
+            "label": "settlementStatus",
+            "comment": "",
+            "domain": "MarketFlexibilityService",
+            "range": "string",
+            "source": "shift_market_flexibility_service.owl"
+        },
+        "smartMeterID": {
+            "iri": "http://shift-ontology.org/core#smartMeterID",
+            "name": "smartMeterID",
+            "label": "smartMeterID",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "string",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "standbyPower_kW": {
+            "iri": "http://shift-ontology.org/core#standbyPower_kW",
+            "name": "standbyPower_kW",
+            "label": "standbyPower_kW",
+            "comment": "",
+            "domain": "ReserveCapacityService",
+            "range": "float",
+            "source": "shift_reserve_capacity_service.owl"
+        },
+        "startTime": {
+            "iri": "http://shift-ontology.org/core#startTime",
+            "name": "startTime",
+            "label": "startTime",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "dateTime",
+            "source": "shift_trade_window.owl"
+        },
+        "stateOfCharge_percent": {
+            "iri": "http://shift-ontology.org/core#stateOfCharge_percent",
+            "name": "stateOfCharge_percent",
+            "label": "stateOfCharge_percent",
+            "comment": "",
+            "domain": "StorageAsset",
+            "range": "decimal",
+            "source": "shift_detailed_asset.owl"
+        },
+        "status": {
+            "iri": "http://shift-ontology.org/core#status",
+            "name": "status",
+            "label": "status",
+            "comment": "",
+            "domain": "Actor",
+            "range": "string",
+            "source": "shift_detailed_actor.owl"
+        },
+        "supportsAutomatedMatching": {
+            "iri": "http://shift-ontology.org/core#supportsAutomatedMatching",
+            "name": "supportsAutomatedMatching",
+            "label": "supportsAutomatedMatching",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "boolean",
+            "source": "shift_transactive_platform.owl"
+        },
+        "supportsRealTimePricing": {
+            "iri": "http://shift-ontology.org/core#supportsRealTimePricing",
+            "name": "supportsRealTimePricing",
+            "label": "supportsRealTimePricing",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "boolean",
+            "source": "shift_transactive_platform.owl"
+        },
+        "supportsSmartContracts": {
+            "iri": "http://shift-ontology.org/core#supportsSmartContracts",
+            "name": "supportsSmartContracts",
+            "label": "supportsSmartContracts",
+            "comment": "",
+            "domain": "TransactivePlatform",
+            "range": "boolean",
+            "source": "shift_transactive_platform.owl"
+        },
+        "tariffID": {
+            "iri": "http://shift-ontology.org/core#tariffID",
+            "name": "tariffID",
+            "label": "tariffID",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "string",
+            "source": "shift_tariff_plan.owl"
+        },
+        "tariffThreshold_EURperkWh": {
+            "iri": "http://example.org/shift#tariffThreshold_EURperkWh",
+            "name": "tariffThreshold_EURperkWh",
+            "label": "tariffThreshold_EURperkWh",
+            "comment": "",
+            "domain": "BehindTheMeterFlexService",
+            "range": "string",
+            "source": "shift_complete_ontology_from_mermaid.owl"
+        },
+        "tariffType": {
+            "iri": "http://shift-ontology.org/core#tariffType",
+            "name": "tariffType",
+            "label": "tariffType",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "string",
+            "source": "shift_tariff_plan.owl"
+        },
+        "temperatureDriftRate_Cpmin": {
+            "iri": "http://shift-ontology.org/core#temperatureDriftRate_Cpmin",
+            "name": "temperatureDriftRate_Cpmin",
+            "label": "temperatureDriftRate_Cpmin",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "float",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "thermalInertiaType": {
+            "iri": "http://shift-ontology.org/core#thermalInertiaType",
+            "name": "thermalInertiaType",
+            "label": "thermalInertiaType",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "string",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "thermalResponseAccuracy_percent": {
+            "iri": "http://shift-ontology.org/core#thermalResponseAccuracy_percent",
+            "name": "thermalResponseAccuracy_percent",
+            "label": "thermalResponseAccuracy_percent",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "decimal",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "thermalStorageCapacity_kWh": {
+            "iri": "http://shift-ontology.org/core#thermalStorageCapacity_kWh",
+            "name": "thermalStorageCapacity_kWh",
+            "label": "thermalStorageCapacity_kWh",
+            "comment": "",
+            "domain": "ThermalAsset",
+            "range": "float",
+            "source": "shift_detailed_asset.owl"
+        },
+        "thermalStorageDuration_min": {
+            "iri": "http://shift-ontology.org/core#thermalStorageDuration_min",
+            "name": "thermalStorageDuration_min",
+            "label": "thermalStorageDuration_min",
+            "comment": "",
+            "domain": "ThermalInertiaService",
+            "range": "integer",
+            "source": "shift_thermal_inertia_service.owl"
+        },
+        "timeGranularity_min": {
+            "iri": "http://shift-ontology.org/core#timeGranularity_min",
+            "name": "timeGranularity_min",
+            "label": "timeGranularity_min",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "integer",
+            "source": "shift_forecast_data.owl"
+        },
+        "totalConnectedLoad_kW": {
+            "iri": "http://shift-ontology.org/core#totalConnectedLoad_kW",
+            "name": "totalConnectedLoad_kW",
+            "label": "totalConnectedLoad_kW",
+            "comment": "",
+            "domain": "Node",
+            "range": "float",
+            "source": "shift_node.owl"
+        },
+        "totalDERCapacity_kW": {
+            "iri": "http://shift-ontology.org/core#totalDERCapacity_kW",
+            "name": "totalDERCapacity_kW",
+            "label": "totalDERCapacity_kW",
+            "comment": "",
+            "domain": "Node",
+            "range": "float",
+            "source": "shift_node.owl"
+        },
+        "tradeEndTime": {
+            "iri": "http://shift-ontology.org/core#tradeEndTime",
+            "name": "tradeEndTime",
+            "label": "tradeEndTime",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "dateTime",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeID": {
+            "iri": "http://shift-ontology.org/core#tradeID",
+            "name": "tradeID",
+            "label": "tradeID",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "string",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeStartTime": {
+            "iri": "http://shift-ontology.org/core#tradeStartTime",
+            "name": "tradeStartTime",
+            "label": "tradeStartTime",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "dateTime",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeTimestamp": {
+            "iri": "http://shift-ontology.org/core#tradeTimestamp",
+            "name": "tradeTimestamp",
+            "label": "tradeTimestamp",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "dateTime",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "tradeType": {
+            "iri": "http://shift-ontology.org/core#tradeType",
+            "name": "tradeType",
+            "label": "tradeType",
+            "comment": "",
+            "domain": "FlexibilityTrade",
+            "range": "string",
+            "source": "shift_flexibility_trade.owl"
+        },
+        "transactionHash": {
+            "iri": "http://shift-ontology.org/core#transactionHash",
+            "name": "transactionHash",
+            "label": "transactionHash",
+            "comment": "",
+            "domain": "PeerToPeerFlexibilityService",
+            "range": "string",
+            "source": "shift_peer_to_peer_flexibility_service.owl"
+        },
+        "unitOfMeasurement": {
+            "iri": "http://shift-ontology.org/core#unitOfMeasurement",
+            "name": "unitOfMeasurement",
+            "label": "unitOfMeasurement",
+            "comment": "",
+            "domain": "SensorAsset",
+            "range": "string",
+            "source": "shift_sensor_asset.owl"
+        },
+        "units": {
+            "iri": "http://shift-ontology.org/core#units",
+            "name": "units",
+            "label": "units",
+            "comment": "",
+            "domain": "ForecastData",
+            "range": "string",
+            "source": "shift_forecast_data.owl"
+        },
+        "updatedAt": {
+            "iri": "http://shift-ontology.org/core#updatedAt",
+            "name": "updatedAt",
+            "label": "updatedAt",
+            "comment": "",
+            "domain": "FlexibilitySchedule",
+            "range": "dateTime",
+            "source": "shift_flexibility_schedule.owl"
+        },
+        "usesSmartContracts": {
+            "iri": "http://shift-ontology.org/core#usesSmartContracts",
+            "name": "usesSmartContracts",
+            "label": "usesSmartContracts",
+            "comment": "",
+            "domain": "PeerFlexClearingMechanism",
+            "range": "boolean",
+            "source": "shift_peer_flex_clearing_mechanism.owl"
+        },
+        "validFrom": {
+            "iri": "http://shift-ontology.org/core#validFrom",
+            "name": "validFrom",
+            "label": "validFrom",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "dateTime",
+            "source": "shift_tariff_plan.owl"
+        },
+        "validUntil": {
+            "iri": "http://shift-ontology.org/core#validUntil",
+            "name": "validUntil",
+            "label": "validUntil",
+            "comment": "",
+            "domain": "TariffPlan",
+            "range": "dateTime",
+            "source": "shift_tariff_plan.owl"
+        },
+        "validatedByRegulator": {
+            "iri": "http://shift-ontology.org/core#validatedByRegulator",
+            "name": "validatedByRegulator",
+            "label": "validatedByRegulator",
+            "comment": "",
+            "domain": "SmartMeterAsset",
+            "range": "boolean",
+            "source": "shift_smart_meter_asset.owl"
+        },
+        "verificationMethod": {
+            "iri": "http://shift-ontology.org/core#verificationMethod",
+            "name": "verificationMethod",
+            "label": "verificationMethod",
+            "comment": "",
+            "domain": "FlexibilityService",
+            "range": "string",
+            "source": "shift_flexibility_service.owl"
+        },
+        "voltageLevel_kV": {
+            "iri": "http://shift-ontology.org/core#voltageLevel_kV",
+            "name": "voltageLevel_kV",
+            "label": "voltageLevel_kV",
+            "comment": "",
+            "domain": "Node",
+            "range": "float",
+            "source": "shift_node.owl"
+        },
+        "voltageSupportType": {
+            "iri": "http://shift-ontology.org/core#voltageSupportType",
+            "name": "voltageSupportType",
+            "label": "voltageSupportType",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "string",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "voltageThresholdRange_V": {
+            "iri": "http://shift-ontology.org/core#voltageThresholdRange_V",
+            "name": "voltageThresholdRange_V",
+            "label": "voltageThresholdRange_V",
+            "comment": "",
+            "domain": "VoltageSupportService",
+            "range": "string",
+            "source": "shift_voltage_support_service.owl"
+        },
+        "windowID": {
+            "iri": "http://shift-ontology.org/core#windowID",
+            "name": "windowID",
+            "label": "windowID",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "string",
+            "source": "shift_trade_window.owl"
+        },
+        "windowType": {
+            "iri": "http://shift-ontology.org/core#windowType",
+            "name": "windowType",
+            "label": "windowType",
+            "comment": "",
+            "domain": "TradeWindow",
+            "range": "string",
+            "source": "shift_trade_window.owl"
+        }
+    },
+    "subclasses": {
+        "FlexibilityService": [
+            "BehindTheMeterFlexService",
+            "DemandResponseService",
+            "FrequencyRegulationService",
+            "MarketFlexibilityService",
+            "PeerToPeerFlexibilityService",
+            "ReserveCapacityService",
+            "ThermalInertiaService",
+            "VoltageSupportService"
+        ],
+        "Actor": [
+            "Aggregator",
+            "Consumer",
+            "DSO",
+            "EnergyCommunity",
+            "FlexibilityServiceProvider",
+            "Flexumer",
+            "MarketOperator",
+            "Producer",
+            "Prosumer",
+            "RegulatoryAuthority",
+            "Retailer",
+            "TSO",
+            "VirtualPowerPlantOperator"
+        ],
+        "Thing": [
+            "Actor",
+            "Asset",
+            "FlexibilityService"
+        ],
+        "Asset": [
+            "BuildingAsset",
+            "ControlAsset",
+            "EVAsset",
+            "GenerationAsset",
+            "LoadAsset",
+            "StorageAsset",
+            "ThermalAsset",
+            "VirtualAsset"
+        ]
+    },
+    "propertiesByDomain": {
+        "object": {
+            "BehindTheMeterFlexService": [
+                "linkedToAsset",
+                "executedByUser",
+                "definedInLocalPolicy",
+                "influencesComfortSystem",
+                "usesTariffSignal"
+            ],
+            "FlexibilityContract": [
+                "monitoredBy",
+                "enforcedBy",
+                "usesTariffPlan",
+                "definesSchedule",
+                "contractBetween"
+            ],
+            "ThermalInertiaService": [
+                "controlledBy",
+                "verifiedBy"
+            ],
+            "ControlAsset": [
+                "assignedToWindow",
+                "reportsToPlatform",
+                "updatesSchedule",
+                "controlsAsset",
+                "connectedToSensor",
+                "activatesService",
+                "managedByActor"
+            ],
+            "SensorAsset": [
+                "usedInFlexService",
+                "connectedToControl",
+                "attachedToNode"
+            ],
+            "TransactivePlatform": [
+                "receivesDataFromMeter",
+                "hostsTariffPlan",
+                "includesClearingMechanism",
+                "operatedByActor",
+                "controlsViaAsset",
+                "integratesActor",
+                "clearsTrade",
+                "interactsWithNode"
+            ],
+            "FlexibilityTrade": [
+                "relatedSchedule",
+                "relatedContract",
+                "tradeSeller",
+                "tradeBuyer",
+                "dispatchedBy",
+                "targetedLocation",
+                "governsService"
+            ],
+            "Asset": [
+                "usedInFlexibilityService",
+                "participatesInFlexibility",
+                "connectedToBuilding",
+                "connectedTo",
+                "assignedToVPPO",
+                "locatedAt"
+            ],
+            "PeerToPeerFlexibilityService": [
+                "clearedBy",
+                "executedThroughPlatform",
+                "offeredBy",
+                "initiatedBy"
+            ],
+            "TradeWindow": [
+                "operatesOnNode",
+                "informedByForecast",
+                "controlsAssetOperation",
+                "includesTrade",
+                "usedByService"
+            ],
+            "ForecastData": [
+                "usedInSchedule",
+                "generatedBySystem",
+                "relatedToAsset",
+                "validatedAgainstData",
+                "usedInTradeWindow",
+                "usedInService"
+            ],
+            "TariffPlan": [
+                "linkedToFlexService",
+                "definedBy",
+                "drivesBTMFlexService",
+                "referencedInForecast",
+                "usedInContract"
+            ],
+            "VoltageSupportService": [
+                "validatedBy",
+                "definedInContract",
+                "deliveredBy",
+                "linkedToSchedule",
+                "managedBy",
+                "triggeredBy"
+            ],
+            "FlexibilitySchedule": [
+                "belongsToActor",
+                "linkedToForecast",
+                "scheduledBy",
+                "updatedBy",
+                "confirmsTrade",
+                "associatedWithService",
+                "associatedWithAsset"
+            ],
+            "StorageAsset": [
+                "chargedFrom",
+                "dischargesTo"
+            ],
+            "PeerFlexClearingMechanism": [
+                "influencesTariffPlan",
+                "designedByActor",
+                "linkedToNode",
+                "deployedOnPlatform",
+                "governsTrade"
+            ],
+            "MarketFlexibilityService": [
+                "measuredBy",
+                "targetedAtZone",
+                "tradedAs",
+                "settledBy"
+            ],
+            "SmartMeterAsset": [
+                "monitorsActor",
+                "usedForValidation",
+                "usedInForecast",
+                "ownedBy",
+                "feedsIntoPlatform",
+                "monitorsAsset"
+            ],
+            "FrequencyRegulationService": [
+                "usedForGridStabilization"
+            ],
+            "Actor": [
+                "participatesIn"
+            ],
+            "Node": [
+                "includedInTradeWindow",
+                "hasSmartMeter",
+                "governedByDSO",
+                "monitoredBySensor",
+                "usedByFlexTrade",
+                "connectedToNode",
+                "hostsAsset"
+            ],
+            "Aggregator": [
+                "aggregates"
+            ],
+            "ReserveCapacityService": [
+                "clearedInMarket"
+            ],
+            "MarketOperator": [
+                "operatesMarket"
+            ],
+            "FlexibilityService": [
+                "participatesInMarket"
+            ],
+            "VirtualPowerPlantOperator": [
+                "controls"
+            ],
+            "EnergyCommunity": [
+                "hasMember"
+            ],
+            "RegulatoryAuthority": [
+                "licensesActor"
+            ]
+        },
+        "datatype": {
+            "BehindTheMeterFlexService": [
+                "carbonReduction_kgCO2eq",
+                "isFullyLocal",
+                "comfortImpactAcknowledged",
+                "isUserConfigurable",
+                "lastLocalAdjustmentTime",
+                "tariffThreshold_EURperkWh",
+                "optOutWindow_min",
+                "btmFlexType",
+                "isBatteryOptimized",
+                "energySaved_kWh"
+            ],
+            "VoltageSupportService": [
+                "serviceID",
+                "isBidirectionalReactiveSupport",
+                "isContinuousResponse",
+                "regulationAccuracy_percent",
+                "voltageThresholdRange_V",
+                "voltageSupportType",
+                "reactivePowerCapacity_kVAR",
+                "powerFactorRange",
+                "activationResponseTime_ms",
+                "equipmentType"
+            ],
+            "DemandResponseService": [
+                "incentiveRate_EURperkWh",
+                "customerOptOutAvailable",
+                "drType",
+                "maximumCurtailment_kW",
+                "scheduledActivation",
+                "minimumCurtailment_kW",
+                "eventNotificationTime_min"
+            ],
+            "Node": [
+                "isPeerTradeEnabled",
+                "congestionRiskScore",
+                "latitude",
+                "voltageLevel_kV",
+                "lastCongestionEvent",
+                "nodeType",
+                "nodeID",
+                "longitude",
+                "isCongestionPoint",
+                "totalDERCapacity_kW",
+                "isIslandable",
+                "totalConnectedLoad_kW"
+            ],
+            "FlexibilityService": [
+                "isAutomated",
+                "verificationMethod",
+                "baselineMethod",
+                "comfortImpactScore",
+                "responseAccuracy_percent",
+                "minimumDuration_min",
+                "maximumDuration_min"
+            ],
+            "PeerToPeerFlexibilityService": [
+                "optInWindow_min",
+                "isExecutedOffMarket",
+                "isCommunityModerated",
+                "agreedFlexVolume_kWh",
+                "consentStatus",
+                "peerFlexType",
+                "peerMatchingAlgorithm",
+                "transactionHash",
+                "isSmartContractBased",
+                "agreedPrice_EURperkWh"
+            ],
+            "Actor": [
+                "country",
+                "isActive",
+                "registrationNumber",
+                "participationStartDate",
+                "actorID",
+                "participationEndDate",
+                "region",
+                "certificationLevel",
+                "actorType",
+                "marketRole",
+                "status"
+            ],
+            "ReserveCapacityService": [
+                "reserveType",
+                "isStrategicReserve",
+                "lastActivatedTimestamp",
+                "isDispatchable",
+                "hasActivationPenalty",
+                "standbyPower_kW",
+                "minimumAvailabilityWindow_hr",
+                "contractedDuration_min",
+                "activationTime_sec",
+                "paymentModel"
+            ],
+            "ForecastData": [
+                "forecastDataHash",
+                "timeGranularity_min",
+                "confidenceInterval_percent",
+                "dataFileURL",
+                "forecastAccuracy_percent",
+                "isUsedInDecisionMaking",
+                "forecastType",
+                "units",
+                "forecastID",
+                "isProbabilistic"
+            ],
+            "FlexibilityContract": [
+                "contractEndTime",
+                "contractType",
+                "isSmartContract",
+                "isAutoRenewable",
+                "minimumDeliveryVolume_kWh",
+                "pricePerUnit_EURperkWh",
+                "activationNoticePeriod_min",
+                "contractStartTime",
+                "contractID",
+                "contractStatus"
+            ],
+            "FrequencyRegulationService": [
+                "frequencyResponseType",
+                "frequencyDeviationThreshold_Hz",
+                "isBidirectional",
+                "activationSignalType",
+                "responseTime_ms",
+                "reservePowerAvailable_kW",
+                "dispatchAccuracy_percent",
+                "settlementInterval_min",
+                "isPrequalified",
+                "reliabilityScore",
+                "lastResponseTimestamp"
+            ],
+            "TariffPlan": [
+                "tariffType",
+                "isUserSelectable",
+                "incentiveBonus_EURperkWh",
+                "penaltyRate_EURperkWh",
+                "applicableToUserType",
+                "billingFrequency",
+                "validFrom",
+                "validUntil",
+                "peakRate_EURperkWh",
+                "isDynamic",
+                "offPeakRate_EURperkWh",
+                "criticalPeakRate_EURperkWh",
+                "baseRate_EURperkWh",
+                "tariffID",
+                "applicableVoltageLevel"
+            ],
+            "PeerFlexClearingMechanism": [
+                "clearingType",
+                "isTransparentLogic",
+                "isRegulatorApproved",
+                "clearingMechanismID",
+                "lastAuditDate",
+                "algorithmVersion",
+                "clearingFrequency_min",
+                "includesEquityWeighting",
+                "codeURL",
+                "isDecentralizedExecution",
+                "usesSmartContracts"
+            ],
+            "FlexibilityTrade": [
+                "tradeStartTime",
+                "tradeTimestamp",
+                "createdByAutomation",
+                "tradeType",
+                "failureReason",
+                "tradeID",
+                "energyVolume_kWh",
+                "priorityLevel",
+                "tradeEndTime"
+            ],
+            "FlexibilitySchedule": [
+                "isInterruptible",
+                "availablePower_kW",
+                "createdBySystem",
+                "isValid",
+                "scheduleType",
+                "scheduleID",
+                "updatedAt",
+                "confidenceScore",
+                "committedPower_kW"
+            ],
+            "SmartMeterAsset": [
+                "accuracyClass",
+                "isUsedForSettlement",
+                "smartMeterID",
+                "firmwareVersion",
+                "isRevenueGrade",
+                "isTamperDetected",
+                "isRemoteReadable",
+                "isBiDirectional",
+                "granularity_sec",
+                "lastReadTime",
+                "meterType",
+                "validatedByRegulator",
+                "dataExportFormat",
+                "lastMaintenanceDate"
+            ],
+            "ControlAsset": [
+                "isEdgeDeployed",
+                "allowsManualOverride",
+                "lastUpdateTime",
+                "controlAccuracy_percent",
+                "isInteroperable",
+                "controlStrategy",
+                "isAutonomous",
+                "controlAssetType",
+                "controlAssetID",
+                "isCyberSecure"
+            ],
+            "Asset": [
+                "operatingStatus",
+                "assetID"
+            ],
+            "TradeWindow": [
+                "windowType",
+                "isMarketClearingWindow",
+                "startTime",
+                "isValidationRequired",
+                "priorityScore",
+                "energyCommitted_kWh",
+                "isRollingWindow",
+                "endTime",
+                "windowID",
+                "clearingPrice_EURperkWh",
+                "duration_min"
+            ],
+            "MarketFlexibilityService": [
+                "dispatchPriorityLevel",
+                "marketFlexType",
+                "isValidated",
+                "offeredVolume_kWh",
+                "clearedVolume_kWh",
+                "isLocationConstrained",
+                "isBilateralContractAllowed",
+                "settlementStatus",
+                "isPayAsBid",
+                "price_EURperkWh",
+                "lastMarketParticipationTime"
+            ],
+            "SensorAsset": [
+                "lastDataCaptureTime",
+                "isFaultDetected",
+                "lastCalibrationDate",
+                "isUsedForValidation",
+                "dataFrequency_sec",
+                "installationDate",
+                "sensorID",
+                "isBatteryPowered",
+                "isWireless",
+                "accuracyRating_percent",
+                "sensorType",
+                "isIndoorSensor",
+                "unitOfMeasurement"
+            ],
+            "TransactivePlatform": [
+                "marketType",
+                "supportsRealTimePricing",
+                "lastUpdatedAt",
+                "platformID",
+                "complianceStatus",
+                "governanceModel",
+                "isClearingEngineDistributed",
+                "interoperabilityLevel",
+                "supportsAutomatedMatching",
+                "platformRegion",
+                "supportsSmartContracts",
+                "isPermissioned",
+                "platformName"
+            ],
+            "StorageAsset": [
+                "powerRating_kW",
+                "stateOfCharge_percent"
+            ],
+            "GenerationAsset": [
+                "installedCapacity_kW"
+            ],
+            "LoadAsset": [
+                "responseTime_sec"
+            ],
+            "ThermalInertiaService": [
+                "comfortBand_Celsius",
+                "thermalStorageDuration_min",
+                "controlAlgorithmType",
+                "temperatureDriftRate_Cpmin",
+                "maxThermalShift_kWh",
+                "isCoOptimizedWithElectricLoad",
+                "isManualOverrideAllowed",
+                "thermalResponseAccuracy_percent",
+                "thermalInertiaType",
+                "isOccupancyAware"
+            ],
+            "BuildingAsset": [
+                "floorArea_m2",
+                "baselineEnergyUse_kWhYr",
+                "buildingType"
+            ],
+            "ThermalAsset": [
+                "coefficientOfPerformance",
+                "thermalStorageCapacity_kWh"
+            ]
+        }
+    },
+    "rules": {
+        "SHIFT-RR-00": {
+            "id": "SHIFT-RR-00",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-00",
+            "label": "SHIFT-RR-00: Infer Flexumer from Asset Ownership",
+            "comment": "If an Actor owns both a consumption asset and either a generation or storage asset, then that Actor is classified as a Flexumer.",
+            "source": "shift_rr_00_infer_flexumer.owl",
+            "appliesToClass": "",
+            "infersClass": "",
+            "condition1": "ownsAsset(?a, ?cAsset) ∧ assetFunction(?cAsset, 'consumption')",
+            "condition2": "ownsAsset(?a, ?gAsset) ∧ (assetFunction(?gAsset, 'generation') ∨ assetFunction(?gAsset, 'storage'))",
+            "result": "rdf:type(?a, Flexumer)"
+        },
+        "SHIFT-RR-01": {
+            "id": "SHIFT-RR-01",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-01",
+            "label": "SHIFT-RR-01: Infer Prosumer from Repeated Trade Participation as Seller",
+            "comment": "If an Actor is the seller in at least three distinct confirmed FlexibilityTrade instances, then classify the Actor as a Prosumer.",
+            "source": "shift_rr_01_infer_prosumer.owl",
+            "appliesToClass": "",
+            "infersClass": "",
+            "condition1": "sellerActor(?t1, ?a) ∧ tradeStatus(?t1, 'Confirmed')",
+            "condition2": "sellerActor(?t2, ?a) ∧ tradeStatus(?t2, 'Confirmed')",
+            "condition3": "sellerActor(?t3, ?a) ∧ tradeStatus(?t3, 'Confirmed')",
+            "result": "rdf:type(?a, Prosumer)"
+        },
+        "SHIFT-RR-02": {
+            "id": "SHIFT-RR-02",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-02",
+            "label": "SHIFT-RR-02: Infer Congestion Point Node",
+            "comment": "If a Node has a connected load greater than 500 kW, DER capacity less than 100 kW, and peer trading is enabled, then it is flagged as a congestion point with a high risk score.",
+            "source": "shift_rr_02_infer_congestion_point.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "setsValue": "congestionRiskScore = 0.8",
+            "condition1": "totalConnectedLoad_kW(?n, ?load) ∧ load > 500",
+            "condition2": "totalDERCapacity_kW(?n, ?der) ∧ der < 100",
+            "condition3": "isPeerTradeEnabled(?n, true)",
+            "result": "isCongestionPoint(?n, true) ∧ congestionRiskScore(?n, 0.8)"
+        },
+        "SHIFT-RR-03": {
+            "id": "SHIFT-RR-03",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-03",
+            "label": "SHIFT-RR-03: Infer Dynamic Tariff Eligibility",
+            "comment": "If an Actor owns a remote-readable smart meter, a controllable asset, and is part of a platform that supports real-time pricing, then they are eligible for dynamic tariffs.",
+            "source": "shift_rr_03_dynamic_tariff_eligibility.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "eligibleForDynamicTariff(?a, true)",
+            "condition1": "ownsAsset(?a, ?m) ∧ SmartMeterAsset(?m) ∧ isRemoteReadable(?m, true)",
+            "condition2": "ownsAsset(?a, ?c) ∧ ControlAsset(?c)",
+            "condition3": "integratesActor(?p, ?a) ∧ supportsRealTimePricing(?p, true)"
+        },
+        "SHIFT-RR-04": {
+            "id": "SHIFT-RR-04",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-04",
+            "label": "SHIFT-RR-04: Validate Trade Deadline Expiry",
+            "comment": "If a FlexibilityTrade is still in Pending or InProgress status and its deliveryEndTime has passed, then it should be marked as Expired.",
+            "source": "shift_rr_04_trade_expiry.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'Expired')",
+            "condition1": "tradeStatus(?t, 'Pending') ∨ tradeStatus(?t, 'InProgress')",
+            "condition2": "deliveryEndTime(?t, ?end) ∧ end < now()"
+        },
+        "SHIFT-RR-05": {
+            "id": "SHIFT-RR-05",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-05",
+            "label": "SHIFT-RR-05: Activate FlexibilityService Based on Forecasted Overload",
+            "comment": "If forecasted load at a node exceeds a threshold and a linked FlexibilityService is inactive, then activate the service and record the activation reason.",
+            "source": "shift_rr_05_activate_flex_service.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isActive(?s, true) ∧ activationReason(?s, 'ForecastTrigger')",
+            "condition1": "linkedToNode(?f, ?n) ∧ predictedLoad_kW(?f, ?load) ∧ load > 450",
+            "condition2": "linkedToNode(?s, ?n) ∧ isActive(?s, false)"
+        },
+        "SHIFT-RR-06": {
+            "id": "SHIFT-RR-06",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-06",
+            "label": "SHIFT-RR-06: Auto-Finalize Validated Trade",
+            "comment": "If a FlexibilityTrade is validated and its deliveryEndTime has passed while the status is InProgress, then the trade is marked as Finalized.",
+            "source": "shift_rr_06_finalize_validated_trade.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'Finalized')",
+            "condition1": "isValidated(?t, true)",
+            "condition2": "tradeStatus(?t, 'InProgress')",
+            "condition3": "deliveryEndTime(?t, ?end) ∧ end < now()"
+        },
+        "SHIFT-RR-07": {
+            "id": "SHIFT-RR-07",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-07",
+            "label": "SHIFT-RR-07: Auto-Fail Trade If Asset Is Offline",
+            "comment": "If the assigned asset of a FlexibilityTrade is unavailable (isAvailable = false) during InProgress or Approved status, then the trade is marked as Failed and the outcome is set to UnavailableAsset.",
+            "source": "shift_rr_07_fail_if_asset_offline.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'Failed') ∧ tradeOutcome(?t, 'UnavailableAsset')",
+            "condition1": "assignedAsset(?t, ?a) ∧ isAvailable(?a, false)",
+            "condition2": "tradeStatus(?t, 'InProgress') ∨ tradeStatus(?t, 'Approved')"
+        },
+        "SHIFT-RR-08": {
+            "id": "SHIFT-RR-08",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-08",
+            "label": "SHIFT-RR-08: Activate Backup Trade If Primary Fails",
+            "comment": "If a FlexibilityTrade fails and has backup trades listed, the first pending backup is approved. The original trade's outcome is marked as BackupActivated.",
+            "source": "shift_rr_08_activate_backup_trade.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?backup, 'Approved') ∧ tradeOutcome(?primary, 'BackupActivated')",
+            "condition1": "tradeStatus(?primary, 'Failed')",
+            "condition2": "backupTradeList(?primary, ?backup) ∧ tradeStatus(?backup, 'Pending')"
+        },
+        "SHIFT-RR-09": {
+            "id": "SHIFT-RR-09",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-09",
+            "label": "SHIFT-RR-09: Mark FlexibilityService as Completed After Contract End",
+            "comment": "If the associated contract for a FlexibilityService has ended and the service is no longer active, then mark the service status as Completed.",
+            "source": "shift_rr_09_service_completed_after_contract.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "serviceStatus(?s, 'Completed')",
+            "condition1": "associatedContract(?s, ?c) ∧ contractEndDate(?c, ?end) ∧ end < now()",
+            "condition2": "isActive(?s, false)"
+        },
+        "SHIFT-RR-10": {
+            "id": "SHIFT-RR-10",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-10",
+            "label": "SHIFT-RR-10: Infer ControlAsset Capability for Participation",
+            "comment": "If a ControlAsset is bi-directional, remotely controllable, and has a response time of 60 seconds or less, then it is eligible to participate in flexibility services.",
+            "source": "shift_rr_10_control_asset_eligibility.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isFlexEligible(?c, true)",
+            "condition1": "isBiDirectional(?c, true)",
+            "condition2": "isRemotelyControllable(?c, true)",
+            "condition3": "responseTime_sec(?c, ?t) ∧ t ≤ 60"
+        },
+        "SHIFT-RR-11": {
+            "id": "SHIFT-RR-11",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-11",
+            "label": "SHIFT-RR-11: Identify Node as LocalFlexZone",
+            "comment": "If a Node has peer trading enabled and at least three distinct FlexibilityServices linked to it, then it should be categorized as a LocalFlexZone.",
+            "source": "shift_rr_11_identify_local_flex_zone.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "nodeCategory(?n, 'LocalFlexZone')",
+            "condition1": "isPeerTradeEnabled(?n, true)",
+            "condition2": "linkedToNode(?s1, ?n), linkedToNode(?s2, ?n), linkedToNode(?s3, ?n)",
+            "condition3": "?s1 ≠ ?s2 ∧ ?s2 ≠ ?s3 ∧ ?s1 ≠ ?s3"
+        },
+        "SHIFT-RR-12": {
+            "id": "SHIFT-RR-12",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-12",
+            "label": "SHIFT-RR-12: Recommend Contract Renewal for High-Performance Services",
+            "comment": "If a FlexibilityService has a performance score of 0.9 or higher and the associated contract has ended, then recommend renewal of the contract.",
+            "source": "shift_rr_12_contract_renewal_recommendation.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "recommendRenewal(?c, true)",
+            "condition1": "associatedContract(?s, ?c)",
+            "condition2": "servicePerformanceScore(?s, ?score) ∧ score ≥ 0.9",
+            "condition3": "contractEndDate(?c, ?end) ∧ end < now()"
+        },
+        "SHIFT-RR-13": {
+            "id": "SHIFT-RR-13",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-13",
+            "label": "SHIFT-RR-13: Flag Schedule Conflict Between Active Services",
+            "comment": "If two FlexibilityService instances are active and linked to the same node or asset with overlapping schedules, then both are flagged with a schedule conflict.",
+            "source": "shift_rr_13_schedule_conflict.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "hasScheduleConflict(?s1, true), hasScheduleConflict(?s2, true)",
+            "condition1": "?s1 ≠ ?s2 ∧ isActive(?s1, true) ∧ isActive(?s2, true)",
+            "condition2": "linkedToNode(?s1, ?n) ∧ linkedToNode(?s2, ?n)",
+            "condition3": "scheduleStartTime(?s1, ?start1) ∧ scheduleEndTime(?s1, ?end1) ∧ scheduleStartTime(?s2, ?start2) ∧ scheduleEndTime(?s2, ?end2)",
+            "condition4": "?start1 < ?end2 ∧ ?start2 < ?end1"
+        },
+        "SHIFT-RR-14": {
+            "id": "SHIFT-RR-14",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-14",
+            "label": "SHIFT-RR-14: Infer Trusted Aggregator from Compliance & Track Record",
+            "comment": "If an Aggregator has full compliance, average delivery rate ≥ 0.95, no unresolved disputes, and a recent audit date within the last 12 months, then they are classified as a Trusted Aggregator.",
+            "source": "shift_rr_14_trusted_aggregator.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isTrustedAggregator(?a, true)",
+            "condition1": "complianceScore(?a, 1.0)",
+            "condition2": "averageDeliveryRate(?a, ?rate) ∧ rate ≥ 0.95",
+            "condition3": "hasUnresolvedDisputes(?a, false)",
+            "condition4": "auditDate(?a, ?d) ∧ d ≥ now() - 12 months"
+        },
+        "SHIFT-RR-15": {
+            "id": "SHIFT-RR-15",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-15",
+            "label": "SHIFT-RR-15: Auto-Enforce Trade Cap per TariffPlan",
+            "comment": "If an Actor exceeds the number of trades allowed in their TariffPlan within the current month, then they are flagged as having reached their trade cap.",
+            "source": "shift_rr_15_trade_cap_per_tariff.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeCapReached(?a, true)",
+            "condition1": "hasTariffPlan(?a, ?p) ∧ maxMonthlyTrades(?p, ?limit)",
+            "condition2": "count(FlexibilityTrade in currentMonth for ?a) ≥ ?limit"
+        },
+        "SHIFT-RR-16": {
+            "id": "SHIFT-RR-16",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-16",
+            "label": "SHIFT-RR-16: Auto-Approve Trade Within Trusted Circle",
+            "comment": "If both buyer and seller in a FlexibilityTrade belong to the same Community Market Circle (CMC) and are mutually trusted, and the trade is pending, then approve the trade automatically.",
+            "source": "shift_rr_16_auto_approve_trusted_circle.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'Approved')",
+            "condition1": "buyerActor(?t, ?b) ∧ sellerActor(?t, ?s)",
+            "condition2": "belongsToCMC(?b, ?c) ∧ belongsToCMC(?s, ?c)",
+            "condition3": "mutuallyTrusted(?b, ?s, true)",
+            "condition4": "tradeStatus(?t, 'Pending')"
+        },
+        "SHIFT-RR-17": {
+            "id": "SHIFT-RR-17",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-17",
+            "label": "SHIFT-RR-17: Flag Underperformance in FlexibilityService Delivery",
+            "comment": "If a FlexibilityService underdelivers on three or more occasions within the last 90 days (i.e., measured response is below 80% of the committed value), it is flagged as underperforming.",
+            "source": "shift_rr_17_flag_underperformance.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isUnderperforming(?s, true)",
+            "condition1": "hasDeliveryEvent(?s, ?e1), hasDeliveryEvent(?s, ?e2), hasDeliveryEvent(?s, ?e3)",
+            "condition2": "committedValue_kW(?e, ?c), measuredResponse_kW(?e, ?m), c > 0, m/c < 0.8",
+            "condition3": "timestamp(?e) > now() - 90 days"
+        },
+        "SHIFT-RR-18": {
+            "id": "SHIFT-RR-18",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-18",
+            "label": "SHIFT-RR-18: Infer Asset Type Based on Capabilities",
+            "comment": "Classifies an asset as BatteryAsset, EVAsset, or HeatPumpAsset based on properties such as bidirectionality, mobility, energy storage, and functional roles.",
+            "source": "shift_rr_18_asset_type_inference.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "condition1": "BatteryAsset Inference: isBiDirectional=true ∧ canStoreEnergy=true ∧ isStationary=true",
+            "condition2": "EVAsset Inference: isBiDirectional=true ∧ canStoreEnergy=true ∧ isMobile=true",
+            "condition3": "HeatPumpAsset Inference: assetFunction includes heating/cooling ∧ isControllable=true ∧ usesThermalEnergy=true",
+            "result": "rdf:type(?a, BatteryAsset | EVAsset | HeatPumpAsset)"
+        },
+        "SHIFT-RR-19": {
+            "id": "SHIFT-RR-19",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-19",
+            "label": "SHIFT-RR-19: Detect Overcommitment Risk in Node Energy Balance",
+            "comment": "If the sum of committed energy from all active FlexibilityServices linked to a Node exceeds the Node's DER capacity, then the Node is flagged as at risk of overcommitment.",
+            "source": "shift_rr_19_node_overcommitment_risk.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "atRiskOfOvercommitment(?n, true)",
+            "condition1": "linkedToNode(?s, ?n), isActive(?s, true), committedValue_kW(?s, ?v)",
+            "condition2": "sum(?v for all ?s) > totalDERCapacity_kW(?n)"
+        },
+        "SHIFT-RR-20": {
+            "id": "SHIFT-RR-20",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-20",
+            "label": "SHIFT-RR-20: Auto-Assign TariffPlan Based on Actor Profile",
+            "comment": "If an Actor is a Flexumer or Prosumer, owns a bidirectional asset, and has average monthly consumption below 500 kWh, then they are assigned the BaseDynamicPlan tariff.",
+            "source": "shift_rr_20_auto_assign_tariff.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "hasTariffPlan(?a, BaseDynamicPlan)",
+            "condition1": "userType(?a, 'Flexumer' or 'Prosumer')",
+            "condition2": "ownsAsset(?a, ?as) ∧ isBiDirectional(?as, true)",
+            "condition3": "avgMonthlyConsumption_kWh(?a, ?c) ∧ c < 500"
+        },
+        "SHIFT-RR-21": {
+            "id": "SHIFT-RR-21",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-21",
+            "label": "SHIFT-RR-21: Recommend Battery Storage for Flexumers with Solar Excess",
+            "comment": "If a Flexumer owns a SolarPVAsset and the average monthly generation exceeds their consumption, recommend a BatteryAsset installation.",
+            "source": "shift_rr_21_recommend_battery_for_solar_excess.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "recommendBatteryStorage(?a, true)",
+            "condition1": "ownsAsset(?a, ?pv) ∧ SolarPVAsset(?pv)",
+            "condition2": "avgMonthlyGeneration_kWh(?pv, ?g) ∧ avgMonthlyConsumption_kWh(?a, ?c) ∧ g > c"
+        },
+        "SHIFT-RR-22": {
+            "id": "SHIFT-RR-22",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-22",
+            "label": "SHIFT-RR-22: Flag Invalid FlexibilityTrade Across Multiple Trade Windows",
+            "comment": "If a FlexibilityTrade spans more than 3 trade windows (i.e., over 90 minutes) without multi-window approval, it is marked as Invalid and the outcome is set to ExceedsWindowLimit.",
+            "source": "shift_rr_22_trade_window_violation.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'Invalid'), tradeOutcome(?t, 'ExceedsWindowLimit')",
+            "condition1": "deliveryStartTime(?t, ?start), deliveryEndTime(?t, ?end)",
+            "condition2": "duration(end - start) > 90 minutes",
+            "condition3": "hasMultiWindowApproval(?t, false)"
+        },
+        "SHIFT-RR-23": {
+            "id": "SHIFT-RR-23",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-23",
+            "label": "SHIFT-RR-23: Flag Conflicting TariffPlan Attributes",
+            "comment": "If a TariffPlan includes both flat rate pricing and dynamic pricing attributes, it is flagged as conflicting with conflictType set to FlatVsDynamic.",
+            "source": "shift_rr_23_tariff_conflict.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "hasTariffConflict(?p, true), conflictType(?p, 'FlatVsDynamic')",
+            "condition1": "hasFlatRate(?p, true)",
+            "condition2": "hasDynamicPricing(?p, true)"
+        },
+        "SHIFT-RR-24": {
+            "id": "SHIFT-RR-24",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-24",
+            "label": "SHIFT-RR-24: Recommend Aggregation for Low-Volume Flexumer",
+            "comment": "If a Flexumer's total monthly trade volume is below 100 kWh and they are not currently aggregated, then recommend enrollment with an Aggregator.",
+            "source": "shift_rr_24_recommend_aggregator.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "recommendAggregatorEnrollment(?a, true)",
+            "condition1": "totalMonthlyTradeVolume_kWh(?a, ?v) ∧ v < 100",
+            "condition2": "isAggregated(?a, false)"
+        },
+        "SHIFT-RR-25": {
+            "id": "SHIFT-RR-25",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-25",
+            "label": "SHIFT-RR-25: Auto-Disable FlexibilityService After 3 Failed Trades",
+            "comment": "If a FlexibilityService is linked to 3 or more failed trades in the past 30 days, it is marked as inactive and its serviceStatus is set to AutoDisabled.",
+            "source": "shift_rr_25_auto_disable_service_failed_trades.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isActive(?s, false), serviceStatus(?s, 'AutoDisabled')",
+            "condition1": "linkedToService(?t, ?s), tradeStatus(?t, 'Failed'), timestamp(?t) ≥ now() - 30 days",
+            "condition2": "3 or more matching trades"
+        },
+        "SHIFT-RR-26": {
+            "id": "SHIFT-RR-26",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-26",
+            "label": "SHIFT-RR-26: Flag Actor for Non-Compliance",
+            "comment": "If an Actor has two or more active contracts with deliveryComplianceScore below 0.85 in the last 60 days, they are flagged as non-compliant.",
+            "source": "shift_rr_26_flag_actor_non_compliance.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "isCompliant(?a, false), complianceStatus(?a, 'Flagged: Repeated Non-Compliance')",
+            "condition1": "associatedActor(?c, ?a), contractStatus(?c, 'Active')",
+            "condition2": "deliveryComplianceScore(?c, ?s), s < 0.85",
+            "condition3": "contractDeliveryWindow(?c) within last 60 days",
+            "condition4": "two or more contracts matching above conditions"
+        },
+        "SHIFT-RR-27": {
+            "id": "SHIFT-RR-27",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-27",
+            "label": "SHIFT-RR-27: Require Consent for Trading Outside CMC",
+            "comment": "If the buyer and seller in a FlexibilityTrade belong to different Community Market Circles and no consent is set, the trade is marked as PendingConsent and blocked with reason CMCConsentRequired.",
+            "source": "shift_rr_27_require_cmc_consent.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tradeStatus(?t, 'PendingConsent'), tradeBlockReason(?t, 'CMCConsentRequired')",
+            "condition1": "buyerActor(?t, ?b), sellerActor(?t, ?s)",
+            "condition2": "belongsToCMC(?b, ?c1), belongsToCMC(?s, ?c2), c1 ≠ c2",
+            "condition3": "hasCMCConsent(?t, false)"
+        },
+        "SHIFT-RR-28": {
+            "id": "SHIFT-RR-28",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-28",
+            "label": "SHIFT-RR-28: Label Asset as LowReliability",
+            "comment": "If more than 20% of an asset's activation events in the last 30 days failed (minimum 5 activations), label the asset as LowReliability and update the reliability check timestamp.",
+            "source": "shift_rr_28_label_lowreliability.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "reliabilityStatus(?a, 'LowReliability'), lastReliabilityCheckDate(?a, now())",
+            "condition1": "hasActivationEvent(?a, ?e), eventTimestamp(?e) ≥ now() - 30 days",
+            "condition2": "count(totalActivations) ≥ 5",
+            "condition3": "count(failedActivations) / totalActivations > 0.2"
+        },
+        "SHIFT-RR-29": {
+            "id": "SHIFT-RR-29",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-29",
+            "label": "SHIFT-RR-29: Reward Flexumer for Net Grid Export",
+            "comment": "If a Flexumer exports more energy than they import over a month, and the export is more than 100 kWh, they are marked as eligible for rewards and tagged as NetExporter.",
+            "source": "shift_rr_29_reward_net_export.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "rewardEligibilityStatus(?a, 'NetExporter'), eligibleForBonus(?a, true)",
+            "condition1": "monthlyExport_kWh(?a, ?exp), monthlyImport_kWh(?a, ?imp)",
+            "condition2": "?exp > ?imp ∧ ?exp > 100"
+        },
+        "SHIFT-RR-30": {
+            "id": "SHIFT-RR-30",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-30",
+            "label": "SHIFT-RR-30: Apply Bonus for Multi-Trade Participation",
+            "comment": "If an Actor is involved in 5 or more successful trades in the current month, they are tagged as ActiveParticipant and marked eligible for a bonus.",
+            "source": "shift_rr_30_bonus_multi_trade_participation.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "bonusStatus(?a, 'ActiveParticipant'), eligibleForBonus(?a, true)",
+            "condition1": "FlexibilityTrade(?t), (buyerActor or sellerActor)(?t, ?a)",
+            "condition2": "tradeStatus(?t, 'Success'), tradeTimestamp(?t) in currentMonth",
+            "condition3": "count(successful trades for ?a) ≥ 5"
+        },
+        "SHIFT-RR-31": {
+            "id": "SHIFT-RR-31",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-31",
+            "label": "SHIFT-RR-31: Flag TariffPlan for Low Revenue Per Trade",
+            "comment": "If the average revenue per trade for a TariffPlan over the past 30 days falls below €1.00, flag the plan as Underperforming and recommend review.",
+            "source": "shift_rr_31_tariff_low_revenue_flag.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "tariffPerformanceStatus(?p, 'Underperforming'), recommendTariffReview(?p, true)",
+            "condition1": "hasTariffPlan(?a, ?p), (buyerActor or sellerActor)(?t, ?a)",
+            "condition2": "tradeRevenue(?t, ?r), tradeTimestamp(?t) ≥ now() - 30 days",
+            "condition3": "average(?r for all ?t linked to ?p) < 1.0"
+        },
+        "SHIFT-RR-32": {
+            "id": "SHIFT-RR-32",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-32",
+            "label": "SHIFT-RR-32: Recommend Green Upgrade for Fossil-Heavy Flexumers",
+            "comment": "If a Flexumer's fossil fuel-based consumption exceeds 50% of total energy use (minimum 200 kWh), recommend a green upgrade and tag their sustainability score as BelowStandard.",
+            "source": "shift_rr_32_green_upgrade_recommendation.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "recommendGreenUpgrade(?a, true), sustainabilityScore(?a, 'BelowStandard')",
+            "condition1": "fossilEnergy_kWh(?a, ?f), totalConsumption_kWh(?a, ?t)",
+            "condition2": "?f / ?t > 0.5, ?t ≥ 200"
+        },
+        "SHIFT-RR-33": {
+            "id": "SHIFT-RR-33",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-33",
+            "label": "SHIFT-RR-33: Tag GreenChampion Flexumers",
+            "comment": "If a Flexumer has maintained net zero or negative carbon balance for 12 consecutive months, tag them with the GreenChampion badge and mark them eligible for green rewards.",
+            "source": "shift_rr_33_green_champion_badge.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "sustainabilityBadge(?a, 'GreenChampion'), eligibleForGreenRewards(?a, true)",
+            "condition1": "monthlyCarbonBalance_kgCO2(?a, ?c) ≤ 0 over 12 consecutive months"
+        },
+        "SHIFT-RR-34": {
+            "id": "SHIFT-RR-34",
+            "iri": "http://shift-ontology.org/core#SHIFT-RR-34",
+            "label": "SHIFT-RR-34: Auto-Bundle FlexibilityServices by Geographic Proximity",
+            "comment": "If two FlexibilityServices are within 2 km and have overlapping activation windows while both are active, group them into a FlexibilityBundle with a shared activation window.",
+            "source": "shift_rr_34_geo_bundle_services.owl",
+            "appliesToClass": "",
+            "infersProperty": "",
+            "result": "FlexibilityBundle(?b), hasMember(?b, ?s1), hasMember(?b, ?s2), bundleActivationWindow(?b, intersection(activationWindow(?s1), activationWindow(?s2)))",
+            "condition1": "geoDistance(?s1, ?s2) ≤ 2 km",
+            "condition2": "activationWindow(?s1) overlaps activationWindow(?s2)",
+            "condition3": "isActive(?s1, true), isActive(?s2, true)"
+        }
+    }
+}

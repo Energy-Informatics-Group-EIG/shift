@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-30: Apply Bonus for Multi-Trade Participation</rdfs:label>
+    <rdfs:comment>If an Actor is involved in 5 or more successful trades in the current month, they are tagged as ActiveParticipant and marked eligible for a bonus.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#eligibleForBonus"/>
+    <shift:result>bonusStatus(?a, 'ActiveParticipant'), eligibleForBonus(?a, true)</shift:result>
+    <shift:condition1>FlexibilityTrade(?t), (buyerActor or sellerActor)(?t, ?a)</shift:condition1>
+    <shift:condition2>tradeStatus(?t, 'Success'), tradeTimestamp(?t) in currentMonth</shift:condition2>
+    <shift:condition3>count(successful trades for ?a) ≥ 5</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

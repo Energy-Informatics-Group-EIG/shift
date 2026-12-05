@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-07">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-07: Auto-Fail Trade If Asset Is Offline</rdfs:label>
+    <rdfs:comment>If the assigned asset of a FlexibilityTrade is unavailable (isAvailable = false) during InProgress or Approved status, then the trade is marked as Failed and the outcome is set to UnavailableAsset.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'Failed') ∧ tradeOutcome(?t, 'UnavailableAsset')</shift:result>
+    <shift:condition1>assignedAsset(?t, ?a) ∧ isAvailable(?a, false)</shift:condition1>
+    <shift:condition2>tradeStatus(?t, 'InProgress') ∨ tradeStatus(?t, 'Approved')</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

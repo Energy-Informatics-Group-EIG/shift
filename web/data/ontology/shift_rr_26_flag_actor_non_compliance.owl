@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-26: Flag Actor for Non-Compliance</rdfs:label>
+    <rdfs:comment>If an Actor has two or more active contracts with deliveryComplianceScore below 0.85 in the last 60 days, they are flagged as non-compliant.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#complianceStatus"/>
+    <shift:result>isCompliant(?a, false), complianceStatus(?a, 'Flagged: Repeated Non-Compliance')</shift:result>
+    <shift:condition1>associatedActor(?c, ?a), contractStatus(?c, 'Active')</shift:condition1>
+    <shift:condition2>deliveryComplianceScore(?c, ?s), s &lt; 0.85</shift:condition2>
+    <shift:condition3>contractDeliveryWindow(?c) within last 60 days</shift:condition3>
+    <shift:condition4>two or more contracts matching above conditions</shift:condition4>
+  </rdf:Description>
+</rdf:RDF>

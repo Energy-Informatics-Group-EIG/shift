@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-01: Infer Prosumer from Repeated Trade Participation as Seller</rdfs:label>
+    <rdfs:comment>If an Actor is the seller in at least three distinct confirmed FlexibilityTrade instances, then classify the Actor as a Prosumer.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersClass rdf:resource="http://shift-ontology.org/core#Prosumer"/>
+    <shift:condition1>sellerActor(?t1, ?a) ∧ tradeStatus(?t1, 'Confirmed')</shift:condition1>
+    <shift:condition2>sellerActor(?t2, ?a) ∧ tradeStatus(?t2, 'Confirmed')</shift:condition2>
+    <shift:condition3>sellerActor(?t3, ?a) ∧ tradeStatus(?t3, 'Confirmed')</shift:condition3>
+    <shift:result>rdf:type(?a, Prosumer)</shift:result>
+  </rdf:Description>
+</rdf:RDF>

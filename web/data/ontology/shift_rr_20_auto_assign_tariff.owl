@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-20: Auto-Assign TariffPlan Based on Actor Profile</rdfs:label>
+    <rdfs:comment>If an Actor is a Flexumer or Prosumer, owns a bidirectional asset, and has average monthly consumption below 500 kWh, then they are assigned the BaseDynamicPlan tariff.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#hasTariffPlan"/>
+    <shift:result>hasTariffPlan(?a, BaseDynamicPlan)</shift:result>
+    <shift:condition1>userType(?a, 'Flexumer' or 'Prosumer')</shift:condition1>
+    <shift:condition2>ownsAsset(?a, ?as) ∧ isBiDirectional(?as, true)</shift:condition2>
+    <shift:condition3>avgMonthlyConsumption_kWh(?a, ?c) ∧ c &lt; 500</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

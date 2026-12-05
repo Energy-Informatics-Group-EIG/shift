@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-15: Auto-Enforce Trade Cap per TariffPlan</rdfs:label>
+    <rdfs:comment>If an Actor exceeds the number of trades allowed in their TariffPlan within the current month, then they are flagged as having reached their trade cap.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeCapReached"/>
+    <shift:result>tradeCapReached(?a, true)</shift:result>
+    <shift:condition1>hasTariffPlan(?a, ?p) ∧ maxMonthlyTrades(?p, ?limit)</shift:condition1>
+    <shift:condition2>count(FlexibilityTrade in currentMonth for ?a) ≥ ?limit</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

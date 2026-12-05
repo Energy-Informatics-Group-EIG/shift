@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-18: Infer Asset Type Based on Capabilities</rdfs:label>
+    <rdfs:comment>Classifies an asset as BatteryAsset, EVAsset, or HeatPumpAsset based on properties such as bidirectionality, mobility, energy storage, and functional roles.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <shift:infersProperty rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#type"/>
+    <shift:condition1>BatteryAsset Inference: isBiDirectional=true ∧ canStoreEnergy=true ∧ isStationary=true</shift:condition1>
+    <shift:condition2>EVAsset Inference: isBiDirectional=true ∧ canStoreEnergy=true ∧ isMobile=true</shift:condition2>
+    <shift:condition3>HeatPumpAsset Inference: assetFunction includes heating/cooling ∧ isControllable=true ∧ usesThermalEnergy=true</shift:condition3>
+    <shift:result>rdf:type(?a, BatteryAsset | EVAsset | HeatPumpAsset)</shift:result>
+  </rdf:Description>
+</rdf:RDF>

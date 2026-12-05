@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-32: Recommend Green Upgrade for Fossil-Heavy Flexumers</rdfs:label>
+    <rdfs:comment>If a Flexumer's fossil fuel-based consumption exceeds 50% of total energy use (minimum 200 kWh), recommend a green upgrade and tag their sustainability score as BelowStandard.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Flexumer"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#recommendGreenUpgrade"/>
+    <shift:result>recommendGreenUpgrade(?a, true), sustainabilityScore(?a, 'BelowStandard')</shift:result>
+    <shift:condition1>fossilEnergy_kWh(?a, ?f), totalConsumption_kWh(?a, ?t)</shift:condition1>
+    <shift:condition2>?f / ?t &gt; 0.5, ?t ≥ 200</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

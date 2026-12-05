@@ -19,12 +19,12 @@ blacknight-support-request.md
 web/install.php
 web/setup.php
 
-# Generated / copied from docs at build time — not committed
-web/data/json/
-web/data/ontology/
-web/data/vault/
+# Downloads built locally — not committed (web/data/ is committed: the deployed site serves it)
 web/downloads/*.zip
 
 # Node/build artefacts from template
 node_modules/
 dist/
+
+# Obsidian editor state
+.obsidian/

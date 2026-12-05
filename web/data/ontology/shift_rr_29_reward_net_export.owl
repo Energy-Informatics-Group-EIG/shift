@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-29: Reward Flexumer for Net Grid Export</rdfs:label>
+    <rdfs:comment>If a Flexumer exports more energy than they import over a month, and the export is more than 100 kWh, they are marked as eligible for rewards and tagged as NetExporter.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Flexumer"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#rewardEligibilityStatus"/>
+    <shift:result>rewardEligibilityStatus(?a, 'NetExporter'), eligibleForBonus(?a, true)</shift:result>
+    <shift:condition1>monthlyExport_kWh(?a, ?exp), monthlyImport_kWh(?a, ?imp)</shift:condition1>
+    <shift:condition2>?exp &gt; ?imp ∧ ?exp &gt; 100</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

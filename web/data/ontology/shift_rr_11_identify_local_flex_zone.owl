@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-11: Identify Node as LocalFlexZone</rdfs:label>
+    <rdfs:comment>If a Node has peer trading enabled and at least three distinct FlexibilityServices linked to it, then it should be categorized as a LocalFlexZone.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Node"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#nodeCategory"/>
+    <shift:result>nodeCategory(?n, 'LocalFlexZone')</shift:result>
+    <shift:condition1>isPeerTradeEnabled(?n, true)</shift:condition1>
+    <shift:condition2>linkedToNode(?s1, ?n), linkedToNode(?s2, ?n), linkedToNode(?s3, ?n)</shift:condition2>
+    <shift:condition3>?s1 ≠ ?s2 ∧ ?s2 ≠ ?s3 ∧ ?s1 ≠ ?s3</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

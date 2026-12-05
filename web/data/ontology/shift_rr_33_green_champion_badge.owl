@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-33: Tag GreenChampion Flexumers</rdfs:label>
+    <rdfs:comment>If a Flexumer has maintained net zero or negative carbon balance for 12 consecutive months, tag them with the GreenChampion badge and mark them eligible for green rewards.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Flexumer"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#sustainabilityBadge"/>
+    <shift:result>sustainabilityBadge(?a, 'GreenChampion'), eligibleForGreenRewards(?a, true)</shift:result>
+    <shift:condition1>monthlyCarbonBalance_kgCO2(?a, ?c) ≤ 0 over 12 consecutive months</shift:condition1>
+  </rdf:Description>
+</rdf:RDF>

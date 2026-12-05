@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-13: Flag Schedule Conflict Between Active Services</rdfs:label>
+    <rdfs:comment>If two FlexibilityService instances are active and linked to the same node or asset with overlapping schedules, then both are flagged with a schedule conflict.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#hasScheduleConflict"/>
+    <shift:result>hasScheduleConflict(?s1, true), hasScheduleConflict(?s2, true)</shift:result>
+    <shift:condition1>?s1 ≠ ?s2 ∧ isActive(?s1, true) ∧ isActive(?s2, true)</shift:condition1>
+    <shift:condition2>linkedToNode(?s1, ?n) ∧ linkedToNode(?s2, ?n)</shift:condition2>
+    <shift:condition3>scheduleStartTime(?s1, ?start1) ∧ scheduleEndTime(?s1, ?end1) ∧ scheduleStartTime(?s2, ?start2) ∧ scheduleEndTime(?s2, ?end2)</shift:condition3>
+    <shift:condition4>?start1 &lt; ?end2 ∧ ?start2 &lt; ?end1</shift:condition4>
+  </rdf:Description>
+</rdf:RDF>

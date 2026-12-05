@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-22: Flag Invalid FlexibilityTrade Across Multiple Trade Windows</rdfs:label>
+    <rdfs:comment>If a FlexibilityTrade spans more than 3 trade windows (i.e., over 90 minutes) without multi-window approval, it is marked as Invalid and the outcome is set to ExceedsWindowLimit.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'Invalid'), tradeOutcome(?t, 'ExceedsWindowLimit')</shift:result>
+    <shift:condition1>deliveryStartTime(?t, ?start), deliveryEndTime(?t, ?end)</shift:condition1>
+    <shift:condition2>duration(end - start) &gt; 90 minutes</shift:condition2>
+    <shift:condition3>hasMultiWindowApproval(?t, false)</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

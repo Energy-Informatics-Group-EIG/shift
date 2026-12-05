@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-03">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-03: Infer Dynamic Tariff Eligibility</rdfs:label>
+    <rdfs:comment>If an Actor owns a remote-readable smart meter, a controllable asset, and is part of a platform that supports real-time pricing, then they are eligible for dynamic tariffs.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#eligibleForDynamicTariff"/>
+    <shift:result>eligibleForDynamicTariff(?a, true)</shift:result>
+    <shift:condition1>ownsAsset(?a, ?m) ∧ SmartMeterAsset(?m) ∧ isRemoteReadable(?m, true)</shift:condition1>
+    <shift:condition2>ownsAsset(?a, ?c) ∧ ControlAsset(?c)</shift:condition2>
+    <shift:condition3>integratesActor(?p, ?a) ∧ supportsRealTimePricing(?p, true)</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

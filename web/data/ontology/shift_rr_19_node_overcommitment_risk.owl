@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-19: Detect Overcommitment Risk in Node Energy Balance</rdfs:label>
+    <rdfs:comment>If the sum of committed energy from all active FlexibilityServices linked to a Node exceeds the Node's DER capacity, then the Node is flagged as at risk of overcommitment.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Node"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#atRiskOfOvercommitment"/>
+    <shift:result>atRiskOfOvercommitment(?n, true)</shift:result>
+    <shift:condition1>linkedToNode(?s, ?n), isActive(?s, true), committedValue_kW(?s, ?v)</shift:condition1>
+    <shift:condition2>sum(?v for all ?s) &gt; totalDERCapacity_kW(?n)</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

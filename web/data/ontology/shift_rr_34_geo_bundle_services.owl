@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-34: Auto-Bundle FlexibilityServices by Geographic Proximity</rdfs:label>
+    <rdfs:comment>If two FlexibilityServices are within 2 km and have overlapping activation windows while both are active, group them into a FlexibilityBundle with a shared activation window.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#hasMember"/>
+    <shift:result>FlexibilityBundle(?b), hasMember(?b, ?s1), hasMember(?b, ?s2), bundleActivationWindow(?b, intersection(activationWindow(?s1), activationWindow(?s2)))</shift:result>
+    <shift:condition1>geoDistance(?s1, ?s2) ≤ 2 km</shift:condition1>
+    <shift:condition2>activationWindow(?s1) overlaps activationWindow(?s2)</shift:condition2>
+    <shift:condition3>isActive(?s1, true), isActive(?s2, true)</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-17: Flag Underperformance in FlexibilityService Delivery</rdfs:label>
+    <rdfs:comment>If a FlexibilityService underdelivers on three or more occasions within the last 90 days (i.e., measured response is below 80% of the committed value), it is flagged as underperforming.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#isUnderperforming"/>
+    <shift:result>isUnderperforming(?s, true)</shift:result>
+    <shift:condition1>hasDeliveryEvent(?s, ?e1), hasDeliveryEvent(?s, ?e2), hasDeliveryEvent(?s, ?e3)</shift:condition1>
+    <shift:condition2>committedValue_kW(?e, ?c), measuredResponse_kW(?e, ?m), c &gt; 0, m/c &lt; 0.8</shift:condition2>
+    <shift:condition3>timestamp(?e) &gt; now() - 90 days</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

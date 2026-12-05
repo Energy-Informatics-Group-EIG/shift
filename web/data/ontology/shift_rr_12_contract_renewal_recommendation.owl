@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-12: Recommend Contract Renewal for High-Performance Services</rdfs:label>
+    <rdfs:comment>If a FlexibilityService has a performance score of 0.9 or higher and the associated contract has ended, then recommend renewal of the contract.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityContract"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#recommendRenewal"/>
+    <shift:result>recommendRenewal(?c, true)</shift:result>
+    <shift:condition1>associatedContract(?s, ?c)</shift:condition1>
+    <shift:condition2>servicePerformanceScore(?s, ?score) ∧ score ≥ 0.9</shift:condition2>
+    <shift:condition3>contractEndDate(?c, ?end) ∧ end &lt; now()</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

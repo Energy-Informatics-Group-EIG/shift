@@ -1,0 +1,15 @@
+.git
+.env*
+**/.env*
+.DS_Store
+**/.DS_Store
+.qodo
+docs
+template
+scripts
+deploy.credentials*
+blacknight-support-request.md
+web/includes/config.local.php
+web/install.php
+web/setup.php
+web/downloads/*.zip

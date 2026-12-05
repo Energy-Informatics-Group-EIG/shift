@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-28: Label Asset as LowReliability</rdfs:label>
+    <rdfs:comment>If more than 20% of an asset's activation events in the last 30 days failed (minimum 5 activations), label the asset as LowReliability and update the reliability check timestamp.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Asset"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#reliabilityStatus"/>
+    <shift:result>reliabilityStatus(?a, 'LowReliability'), lastReliabilityCheckDate(?a, now())</shift:result>
+    <shift:condition1>hasActivationEvent(?a, ?e), eventTimestamp(?e) ≥ now() - 30 days</shift:condition1>
+    <shift:condition2>count(totalActivations) ≥ 5</shift:condition2>
+    <shift:condition3>count(failedActivations) / totalActivations &gt; 0.2</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

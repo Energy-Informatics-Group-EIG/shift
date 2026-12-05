@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-02: Infer Congestion Point Node</rdfs:label>
+    <rdfs:comment>If a Node has a connected load greater than 500 kW, DER capacity less than 100 kW, and peer trading is enabled, then it is flagged as a congestion point with a high risk score.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Node"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#isCongestionPoint"/>
+    <shift:setsValue>congestionRiskScore = 0.8</shift:setsValue>
+    <shift:condition1>totalConnectedLoad_kW(?n, ?load) ∧ load &gt; 500</shift:condition1>
+    <shift:condition2>totalDERCapacity_kW(?n, ?der) ∧ der &lt; 100</shift:condition2>
+    <shift:condition3>isPeerTradeEnabled(?n, true)</shift:condition3>
+    <shift:result>isCongestionPoint(?n, true) ∧ congestionRiskScore(?n, 0.8)</shift:result>
+  </rdf:Description>
+</rdf:RDF>

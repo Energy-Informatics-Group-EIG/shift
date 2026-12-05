@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-16: Auto-Approve Trade Within Trusted Circle</rdfs:label>
+    <rdfs:comment>If both buyer and seller in a FlexibilityTrade belong to the same Community Market Circle (CMC) and are mutually trusted, and the trade is pending, then approve the trade automatically.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'Approved')</shift:result>
+    <shift:condition1>buyerActor(?t, ?b) ∧ sellerActor(?t, ?s)</shift:condition1>
+    <shift:condition2>belongsToCMC(?b, ?c) ∧ belongsToCMC(?s, ?c)</shift:condition2>
+    <shift:condition3>mutuallyTrusted(?b, ?s, true)</shift:condition3>
+    <shift:condition4>tradeStatus(?t, 'Pending')</shift:condition4>
+  </rdf:Description>
+</rdf:RDF>

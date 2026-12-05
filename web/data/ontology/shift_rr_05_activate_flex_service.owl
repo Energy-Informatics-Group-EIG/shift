@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-05">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-05: Activate FlexibilityService Based on Forecasted Overload</rdfs:label>
+    <rdfs:comment>If forecasted load at a node exceeds a threshold and a linked FlexibilityService is inactive, then activate the service and record the activation reason.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#ForecastData"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#isActive"/>
+    <shift:result>isActive(?s, true) ∧ activationReason(?s, 'ForecastTrigger')</shift:result>
+    <shift:condition1>linkedToNode(?f, ?n) ∧ predictedLoad_kW(?f, ?load) ∧ load &gt; 450</shift:condition1>
+    <shift:condition2>linkedToNode(?s, ?n) ∧ isActive(?s, false)</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

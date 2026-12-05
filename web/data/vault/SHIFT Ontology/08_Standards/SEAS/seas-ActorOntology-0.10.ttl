@@ -1,0 +1,95 @@
+# Copyright 2016 ITEA 12004 SEAS Project.
+# Licensed under the Apache License, Version 2.0.
+# Retrieved 2026-07-15 from https://ci.mines-stetienne.fr/seas/ActorOntology
+# (dereferences to text/turtle, version v0.10)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix cc: <http://creativecommons.org/ns#>.
+@prefix seas: <https://w3id.org/seas/>.
+@base <https://w3id.org/seas/>.
+
+seas:ActorOntology a owl:Ontology , voaf:Vocabulary ;
+  dc:title "SEAS-ActorOntology ontology"@en ;
+  dc:issued "2016-01-26"^^xsd:date ;
+  dc:modified "2016-07-21"^^xsd:date ;
+  cc:license <https://creativecommons.org/licenses/by/4.0> ;
+  vann:preferredNamespacePrefix "seas" ;
+  owl:versionIRI <https://w3id.org/seas/ActorOntology-0.10> ;
+  owl:versionInfo "v0.10" .
+
+seas:Actor a owl:Class ;
+  rdfs:label "Actor"@en ;
+  rdfs:comment "An Actor is an entity that can perform actions."@en ;
+  rdfs:subClassOf seas:AbstractEntity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:player a owl:ObjectProperty ;
+  rdfs:label "Player"@en ;
+  rdfs:comment "A Player is an actor that produces, consumes, or store energy."@en ;
+  rdfs:domain seas:Contract ;
+  rdfs:range seas:Actor ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:Operator a owl:Class ;
+  rdfs:label "Operator"@en ;
+  rdfs:comment "An Operator is an actor that regulates operations of players in the system."@en ;
+  rdfs:subClassOf seas:Actor ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:Activity a owl:Class ;
+  rdfs:label "Activity"@en ;
+  rdfs:comment "Activity is a continuous task or process that an entity can be performing."@en ;
+  rdfs:subClassOf seas:AbstractEntity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:ForecastingActivity a owl:Class ;
+  rdfs:label "ForecastingActivity"@en ;
+  rdfs:subClassOf seas:Activity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:PlanningActivity a owl:Class ;
+  rdfs:label "PlanningActivity"@en ;
+  rdfs:subClassOf seas:Activity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:OptimizationActivity a owl:Class ;
+  rdfs:label "OptimizationActivity"@en ;
+  rdfs:subClassOf seas:Activity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:ControlActivity a owl:Class ;
+  rdfs:label "ControlActivity"@en ;
+  rdfs:subClassOf seas:Activity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:AssessmentActivity a owl:Class ;
+  rdfs:label "AssessmentActivity"@en ;
+  rdfs:subClassOf seas:Activity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:Role a owl:Class ;
+  rdfs:label "Role"@en ;
+  rdfs:comment "Abstract role of a Endurant in some (system/domain) context"@en ;
+  rdfs:subClassOf seas:AbstractEntity ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:hasRole a owl:ObjectProperty ;
+  rdfs:label "hasRole"@en ;
+  rdfs:range seas:Role ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:Profile a owl:Class ;
+  rdfs:label "Profile"@en ;
+  rdfs:comment "Characteristics of a system in several measurable aspects with a specific temporalContext"@en ;
+  rdfs:isDefinedBy seas:ActorOntology .
+
+seas:hasProfile a owl:ObjectProperty ;
+  rdfs:label "hasProfile"@en ;
+  rdfs:range seas:Profile ;
+  rdfs:isDefinedBy seas:ActorOntology .

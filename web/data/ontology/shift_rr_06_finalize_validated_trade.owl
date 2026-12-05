@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-06">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-06: Auto-Finalize Validated Trade</rdfs:label>
+    <rdfs:comment>If a FlexibilityTrade is validated and its deliveryEndTime has passed while the status is InProgress, then the trade is marked as Finalized.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'Finalized')</shift:result>
+    <shift:condition1>isValidated(?t, true)</shift:condition1>
+    <shift:condition2>tradeStatus(?t, 'InProgress')</shift:condition2>
+    <shift:condition3>deliveryEndTime(?t, ?end) ∧ end &lt; now()</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

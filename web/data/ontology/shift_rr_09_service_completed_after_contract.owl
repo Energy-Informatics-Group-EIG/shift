@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-09">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-09: Mark FlexibilityService as Completed After Contract End</rdfs:label>
+    <rdfs:comment>If the associated contract for a FlexibilityService has ended and the service is no longer active, then mark the service status as Completed.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#serviceStatus"/>
+    <shift:result>serviceStatus(?s, 'Completed')</shift:result>
+    <shift:condition1>associatedContract(?s, ?c) ∧ contractEndDate(?c, ?end) ∧ end &lt; now()</shift:condition1>
+    <shift:condition2>isActive(?s, false)</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

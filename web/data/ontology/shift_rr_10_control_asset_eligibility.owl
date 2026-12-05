@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-10: Infer ControlAsset Capability for Participation</rdfs:label>
+    <rdfs:comment>If a ControlAsset is bi-directional, remotely controllable, and has a response time of 60 seconds or less, then it is eligible to participate in flexibility services.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#ControlAsset"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#isFlexEligible"/>
+    <shift:result>isFlexEligible(?c, true)</shift:result>
+    <shift:condition1>isBiDirectional(?c, true)</shift:condition1>
+    <shift:condition2>isRemotelyControllable(?c, true)</shift:condition2>
+    <shift:condition3>responseTime_sec(?c, ?t) ∧ t ≤ 60</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

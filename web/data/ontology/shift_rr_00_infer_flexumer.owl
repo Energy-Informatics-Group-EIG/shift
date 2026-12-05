@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-00">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-00: Infer Flexumer from Asset Ownership</rdfs:label>
+    <rdfs:comment>If an Actor owns both a consumption asset and either a generation or storage asset, then that Actor is classified as a Flexumer.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Actor"/>
+    <shift:infersClass rdf:resource="http://shift-ontology.org/core#Flexumer"/>
+    <shift:condition1>ownsAsset(?a, ?cAsset) ∧ assetFunction(?cAsset, 'consumption')</shift:condition1>
+    <shift:condition2>ownsAsset(?a, ?gAsset) ∧ (assetFunction(?gAsset, 'generation') ∨ assetFunction(?gAsset, 'storage'))</shift:condition2>
+    <shift:result>rdf:type(?a, Flexumer)</shift:result>
+  </rdf:Description>
+</rdf:RDF>

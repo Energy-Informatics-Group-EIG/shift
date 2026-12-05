@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-25: Auto-Disable FlexibilityService After 3 Failed Trades</rdfs:label>
+    <rdfs:comment>If a FlexibilityService is linked to 3 or more failed trades in the past 30 days, it is marked as inactive and its serviceStatus is set to AutoDisabled.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityService"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#serviceStatus"/>
+    <shift:result>isActive(?s, false), serviceStatus(?s, 'AutoDisabled')</shift:result>
+    <shift:condition1>linkedToService(?t, ?s), tradeStatus(?t, 'Failed'), timestamp(?t) ≥ now() - 30 days</shift:condition1>
+    <shift:condition2>3 or more matching trades</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

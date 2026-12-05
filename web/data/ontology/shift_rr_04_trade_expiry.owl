@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-04">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-04: Validate Trade Deadline Expiry</rdfs:label>
+    <rdfs:comment>If a FlexibilityTrade is still in Pending or InProgress status and its deliveryEndTime has passed, then it should be marked as Expired.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'Expired')</shift:result>
+    <shift:condition1>tradeStatus(?t, 'Pending') ∨ tradeStatus(?t, 'InProgress')</shift:condition1>
+    <shift:condition2>deliveryEndTime(?t, ?end) ∧ end &lt; now()</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-08">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-08: Activate Backup Trade If Primary Fails</rdfs:label>
+    <rdfs:comment>If a FlexibilityTrade fails and has backup trades listed, the first pending backup is approved. The original trade's outcome is marked as BackupActivated.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?backup, 'Approved') ∧ tradeOutcome(?primary, 'BackupActivated')</shift:result>
+    <shift:condition1>tradeStatus(?primary, 'Failed')</shift:condition1>
+    <shift:condition2>backupTradeList(?primary, ?backup) ∧ tradeStatus(?backup, 'Pending')</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-27: Require Consent for Trading Outside CMC</rdfs:label>
+    <rdfs:comment>If the buyer and seller in a FlexibilityTrade belong to different Community Market Circles and no consent is set, the trade is marked as PendingConsent and blocked with reason CMCConsentRequired.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#FlexibilityTrade"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#tradeStatus"/>
+    <shift:result>tradeStatus(?t, 'PendingConsent'), tradeBlockReason(?t, 'CMCConsentRequired')</shift:result>
+    <shift:condition1>buyerActor(?t, ?b), sellerActor(?t, ?s)</shift:condition1>
+    <shift:condition2>belongsToCMC(?b, ?c1), belongsToCMC(?s, ?c2), c1 ≠ c2</shift:condition2>
+    <shift:condition3>hasCMCConsent(?t, false)</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>

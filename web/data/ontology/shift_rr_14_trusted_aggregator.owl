@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-14: Infer Trusted Aggregator from Compliance &amp; Track Record</rdfs:label>
+    <rdfs:comment>If an Aggregator has full compliance, average delivery rate ≥ 0.95, no unresolved disputes, and a recent audit date within the last 12 months, then they are classified as a Trusted Aggregator.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Aggregator"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#isTrustedAggregator"/>
+    <shift:result>isTrustedAggregator(?a, true)</shift:result>
+    <shift:condition1>complianceScore(?a, 1.0)</shift:condition1>
+    <shift:condition2>averageDeliveryRate(?a, ?rate) ∧ rate ≥ 0.95</shift:condition2>
+    <shift:condition3>hasUnresolvedDisputes(?a, false)</shift:condition3>
+    <shift:condition4>auditDate(?a, ?d) ∧ d ≥ now() - 12 months</shift:condition4>
+  </rdf:Description>
+</rdf:RDF>

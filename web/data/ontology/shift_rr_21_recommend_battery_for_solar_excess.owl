@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-21: Recommend Battery Storage for Flexumers with Solar Excess</rdfs:label>
+    <rdfs:comment>If a Flexumer owns a SolarPVAsset and the average monthly generation exceeds their consumption, recommend a BatteryAsset installation.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#Flexumer"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#recommendBatteryStorage"/>
+    <shift:result>recommendBatteryStorage(?a, true)</shift:result>
+    <shift:condition1>ownsAsset(?a, ?pv) ∧ SolarPVAsset(?pv)</shift:condition1>
+    <shift:condition2>avgMonthlyGeneration_kWh(?pv, ?g) ∧ avgMonthlyConsumption_kWh(?a, ?c) ∧ g &gt; c</shift:condition2>
+  </rdf:Description>
+</rdf:RDF>

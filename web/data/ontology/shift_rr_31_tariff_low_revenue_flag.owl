@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:shift="http://shift-ontology.org/core#"
+>
+  <rdf:Description rdf:about="http://shift-ontology.org/core#SHIFT-RR-31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <rdfs:label>SHIFT-RR-31: Flag TariffPlan for Low Revenue Per Trade</rdfs:label>
+    <rdfs:comment>If the average revenue per trade for a TariffPlan over the past 30 days falls below €1.00, flag the plan as Underperforming and recommend review.</rdfs:comment>
+    <shift:appliesToClass rdf:resource="http://shift-ontology.org/core#TariffPlan"/>
+    <shift:infersProperty rdf:resource="http://shift-ontology.org/core#recommendTariffReview"/>
+    <shift:result>tariffPerformanceStatus(?p, 'Underperforming'), recommendTariffReview(?p, true)</shift:result>
+    <shift:condition1>hasTariffPlan(?a, ?p), (buyerActor or sellerActor)(?t, ?a)</shift:condition1>
+    <shift:condition2>tradeRevenue(?t, ?r), tradeTimestamp(?t) ≥ now() - 30 days</shift:condition2>
+    <shift:condition3>average(?r for all ?t linked to ?p) &lt; 1.0</shift:condition3>
+  </rdf:Description>
+</rdf:RDF>
