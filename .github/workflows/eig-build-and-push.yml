@@ -1,0 +1,63 @@
+name: EIG Build and Push
+
+# Added by eig_new/tools/adopt_project.sh. main -> <repo>:prod ; tag v* -> <repo>:<tag>.
+# Watchtower on eig_projects deploys :prod within ~5 min.
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+
+env:
+  AWS_REGION: eu-west-1
+  ECR_REGISTRY: 495882075545.dkr.ecr.eu-west-1.amazonaws.com
+  ECR_REPOSITORY: ${{ github.event.repository.name }}
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Secret scan (gitleaks, full history)
+        run: |
+          cfg=""; [ -f .gitleaks.toml ] && cfg="--config /repo/.gitleaks.toml"
+          docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.30.1 \
+            detect --source /repo $cfg --redact --no-banner
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          # One role per project (docs/PLAN_OIDC_ROLE_PER_PROJECT.md): trusts only this repo's main + v*, pushes only to its own ECR repo
+          role-to-assume: arn:aws:iam::495882075545:role/eig/eig-gha-${{ github.event.repository.name }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Decide image tag
+        run: |
+          ref="${GITHUB_REF_TYPE}:${GITHUB_REF_NAME}"
+          case "$ref" in
+            branch:main) TAG=prod ;;
+            tag:v*)      TAG="${GITHUB_REF_NAME}" ;;
+            *) echo "Unsupported ref $ref"; exit 1 ;;
+          esac
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          echo "Using tag: $TAG"
+
+      - name: Build and push
+        run: |
+          IMAGE="${ECR_REGISTRY}/${ECR_REPOSITORY}:${TAG}"
+          echo "Building ${IMAGE} from ${GITHUB_SHA}"
+          docker build \
+            --label org.opencontainers.image.revision="${GITHUB_SHA}" \
+            --label org.opencontainers.image.source="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}" \
+            -t "${IMAGE}" .
+          docker push "${IMAGE}"
